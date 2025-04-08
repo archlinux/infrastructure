@@ -419,6 +419,7 @@ locals {
     coc             = { value = "redirect.archlinux.org." }
     git             = { value = "redirect.archlinux.org." }
     "tu-bylaws.aur" = { value = "redirect.archlinux.org." }
+    "auth.matrix"   = { value = "matrix.archlinux.org." }
 
     # MTA-STS
     mta-sts               = { value = "mail.archlinux.org." }

@@ -43,6 +43,7 @@ data "external" "vault_hedgedoc" {
 data "external" "vault_matrix" {
   program = ["${path.module}/../misc/get_key.py", "${path.module}/../group_vars/all/vault_matrix.yml",
     "vault_matrix_openid_client_secret",
+    "vault_matrix_mas_openid_client_secret",
   "--format", "json"]
 }
 
@@ -685,15 +686,20 @@ resource "keycloak_authentication_execution_config" "registration_hcaptcha_actio
 // We want to end up with something like this:
 //
 // Arch Browser flow
-// |- Cookie (A)
-// |- Identity Provider Redirector (A)
-// |- Password and 2FA Subflow (A)
-//   |- Username Password Form (R)
-//   |- 2FA Subflow (R)
-//      |- WebAuthn Authenticator (A)
-//      |- OTP Form (A)
-//      |- OTP Default Subflow (A)
-//         |- OTP Form (R)
+// |- Browser Auth Subflow (R)
+// |  |- Cookie (A)
+// |  |- Identity Provider Redirector (A)
+// |  |- Password and 2FA Subflow (A)
+// |     |- Username Password Form (R)
+// |     |- 2FA Subflow (R)
+// |        |- WebAuthn Authenticator (A)
+// |        |- OTP Form (A)
+// |        |- OTP Default Subflow (A)
+// |           |- OTP Form (R)
+// |- Browser Staff Role Check Subflow (C)
+//    |- Condition - Client Scope (R) [staff_only, negate=false]
+//    |- Condition - User Role (R) [Staff, negate=true]
+//    |- Deny Access (R)
 //
 // IMPORTANT NOTE: Sometimes when changing Authentication Flows via Terraform or UI, flows can become orphaned in which
 // case they'll hang around the database doing nothing useful and blocking alias names and causing 409 CONFLICTS. If such
@@ -706,28 +712,36 @@ resource "keycloak_authentication_flow" "arch_browser_flow" {
   description = "Customized Browser flow that forces 2FA."
 }
 
+resource "keycloak_authentication_subflow" "browser_auth" {
+  realm_id          = "archlinux"
+  alias             = "Browser Auth Subflow"
+  parent_flow_alias = keycloak_authentication_flow.arch_browser_flow.alias
+  requirement       = "REQUIRED"
+  priority          = 1
+}
+
 resource "keycloak_authentication_execution" "cookie" {
   realm_id          = "archlinux"
-  parent_flow_alias = keycloak_authentication_flow.arch_browser_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.browser_auth.alias
   authenticator     = "auth-cookie"
   requirement       = "ALTERNATIVE"
-  priority          = 1
+  priority          = 2
 }
 
 resource "keycloak_authentication_execution" "identity_provider_redirector" {
   realm_id          = "archlinux"
-  parent_flow_alias = keycloak_authentication_flow.arch_browser_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.browser_auth.alias
   authenticator     = "identity-provider-redirector"
   requirement       = "ALTERNATIVE"
-  priority          = 2
+  priority          = 3
 }
 
 resource "keycloak_authentication_subflow" "password_and_2fa" {
   realm_id          = "archlinux"
   alias             = "Password and 2FA subflow"
-  parent_flow_alias = keycloak_authentication_flow.arch_browser_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.browser_auth.alias
   requirement       = "ALTERNATIVE"
-  priority          = 3
+  priority          = 4
 }
 
 resource "keycloak_authentication_execution" "username_password_form" {
@@ -735,7 +749,7 @@ resource "keycloak_authentication_execution" "username_password_form" {
   parent_flow_alias = keycloak_authentication_subflow.password_and_2fa.alias
   authenticator     = "auth-username-password-form"
   requirement       = "REQUIRED"
-  priority          = 4
+  priority          = 5
 }
 
 resource "keycloak_authentication_subflow" "_2fa" {
@@ -743,7 +757,7 @@ resource "keycloak_authentication_subflow" "_2fa" {
   alias             = "2FA subflow"
   parent_flow_alias = keycloak_authentication_subflow.password_and_2fa.alias
   requirement       = "REQUIRED"
-  priority          = 5
+  priority          = 6
 }
 
 resource "keycloak_authentication_execution" "webauthn_form" {
@@ -751,7 +765,7 @@ resource "keycloak_authentication_execution" "webauthn_form" {
   parent_flow_alias = keycloak_authentication_subflow._2fa.alias
   authenticator     = "webauthn-authenticator"
   requirement       = "ALTERNATIVE"
-  priority          = 6
+  priority          = 7
 }
 
 resource "keycloak_authentication_execution" "otp_form" {
@@ -759,7 +773,7 @@ resource "keycloak_authentication_execution" "otp_form" {
   parent_flow_alias = keycloak_authentication_subflow._2fa.alias
   authenticator     = "auth-otp-form"
   requirement       = "ALTERNATIVE"
-  priority          = 7
+  priority          = 8
 }
 
 resource "keycloak_authentication_subflow" "otp_default" {
@@ -767,7 +781,7 @@ resource "keycloak_authentication_subflow" "otp_default" {
   alias             = "OTP Default Subflow"
   parent_flow_alias = keycloak_authentication_subflow._2fa.alias
   requirement       = "ALTERNATIVE"
-  priority          = 8
+  priority          = 9
 }
 
 resource "keycloak_authentication_execution" "otp_default_form" {
@@ -775,16 +789,73 @@ resource "keycloak_authentication_execution" "otp_default_form" {
   parent_flow_alias = keycloak_authentication_subflow.otp_default.alias
   authenticator     = "auth-otp-form"
   requirement       = "REQUIRED"
-  priority          = 9
+  priority          = 10
+}
+
+resource "keycloak_authentication_subflow" "browser_staff_check" {
+  realm_id          = "archlinux"
+  alias             = "Browser Staff Role Check Subflow"
+  parent_flow_alias = keycloak_authentication_flow.arch_browser_flow.alias
+  requirement       = "CONDITIONAL"
+  priority          = 11
+}
+
+resource "keycloak_authentication_execution" "browser_staff_scope_condition" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.browser_staff_check.alias
+  authenticator     = "conditional-client-scope"
+  requirement       = "REQUIRED"
+  priority          = 12
+}
+
+resource "keycloak_authentication_execution_config" "browser_staff_scope_condition_config" {
+  realm_id     = "archlinux"
+  alias        = "browser-staff-scope-condition"
+  execution_id = keycloak_authentication_execution.browser_staff_scope_condition.id
+  config = {
+    "client_scope" = keycloak_openid_client_scope.staff_only.name
+    "negate"       = "false"
+  }
+}
+
+resource "keycloak_authentication_execution" "browser_staff_role_condition" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.browser_staff_check.alias
+  authenticator     = "conditional-user-role"
+  requirement       = "REQUIRED"
+  priority          = 13
+}
+
+resource "keycloak_authentication_execution_config" "browser_staff_role_condition_config" {
+  realm_id     = "archlinux"
+  alias        = "browser-staff-role-condition"
+  execution_id = keycloak_authentication_execution.browser_staff_role_condition.id
+  config = {
+    "condUserRole" = keycloak_role.staff.name
+    "negate"       = "true"
+  }
+}
+
+resource "keycloak_authentication_execution" "browser_staff_deny_access" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.browser_staff_check.alias
+  authenticator     = "deny-access-authenticator"
+  requirement       = "REQUIRED"
+  priority          = 14
 }
 
 // Add new custom post-Identity Provider login flow with forced OTP for some user roles
 //
 // Arch Post IPR Flow
-// |- WebAuthn Form (A)
-// |- OTP Form (A)
-// |- IPR OTP Default Subflow (A)
-//    |- OTP Form (R)
+// |- IPR 2FA Subflow (R)
+// |  |- WebAuthn Form (A)
+// |  |- OTP Form (A)
+// |  |- IPR OTP Default Subflow (A)
+// |     |- OTP Form (R)
+// |- IPR Staff Role Check Subflow (C)
+//    |- Condition - Client Scope (R) [staff_only, negate=false]
+//    |- Condition - User Role (R) [Staff, negate=true]
+//    |- Deny Access (R)
 
 resource "keycloak_authentication_flow" "arch_post_ipr_flow" {
   realm_id    = "archlinux"
@@ -792,28 +863,36 @@ resource "keycloak_authentication_flow" "arch_post_ipr_flow" {
   description = "Post IPR login flow that forces 2FA."
 }
 
+resource "keycloak_authentication_subflow" "ipr_2fa" {
+  realm_id          = "archlinux"
+  alias             = "IPR 2FA Subflow"
+  parent_flow_alias = keycloak_authentication_flow.arch_post_ipr_flow.alias
+  requirement       = "REQUIRED"
+  priority          = 1
+}
+
 resource "keycloak_authentication_execution" "ipr_webauthn_form" {
   realm_id          = "archlinux"
-  parent_flow_alias = keycloak_authentication_flow.arch_post_ipr_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.ipr_2fa.alias
   authenticator     = "webauthn-authenticator"
   requirement       = "ALTERNATIVE"
-  priority          = 1
+  priority          = 2
 }
 
 resource "keycloak_authentication_execution" "ipr_otp_form" {
   realm_id          = "archlinux"
-  parent_flow_alias = keycloak_authentication_flow.arch_post_ipr_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.ipr_2fa.alias
   authenticator     = "auth-otp-form"
   requirement       = "ALTERNATIVE"
-  priority          = 2
+  priority          = 3
 }
 
 resource "keycloak_authentication_subflow" "ipr_otp_default" {
   realm_id          = "archlinux"
   alias             = "IPR OTP Default Subflow"
-  parent_flow_alias = keycloak_authentication_flow.arch_post_ipr_flow.alias
+  parent_flow_alias = keycloak_authentication_subflow.ipr_2fa.alias
   requirement       = "ALTERNATIVE"
-  priority          = 3
+  priority          = 4
 }
 
 resource "keycloak_authentication_execution" "ipr_otp_default_form" {
@@ -821,7 +900,59 @@ resource "keycloak_authentication_execution" "ipr_otp_default_form" {
   parent_flow_alias = keycloak_authentication_subflow.ipr_otp_default.alias
   authenticator     = "auth-otp-form"
   requirement       = "REQUIRED"
-  priority          = 4
+  priority          = 5
+}
+
+resource "keycloak_authentication_subflow" "ipr_staff_check" {
+  realm_id          = "archlinux"
+  alias             = "IPR Staff Role Check Subflow"
+  parent_flow_alias = keycloak_authentication_flow.arch_post_ipr_flow.alias
+  requirement       = "CONDITIONAL"
+  priority          = 6
+}
+
+resource "keycloak_authentication_execution" "ipr_staff_scope_condition" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.ipr_staff_check.alias
+  authenticator     = "conditional-client-scope"
+  requirement       = "REQUIRED"
+  priority          = 7
+}
+
+resource "keycloak_authentication_execution_config" "ipr_staff_scope_condition_config" {
+  realm_id     = "archlinux"
+  alias        = "ipr-staff-scope-condition"
+  execution_id = keycloak_authentication_execution.ipr_staff_scope_condition.id
+  config = {
+    "client_scope" = keycloak_openid_client_scope.staff_only.name
+    "negate"       = "false"
+  }
+}
+
+resource "keycloak_authentication_execution" "ipr_staff_role_condition" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.ipr_staff_check.alias
+  authenticator     = "conditional-user-role"
+  requirement       = "REQUIRED"
+  priority          = 8
+}
+
+resource "keycloak_authentication_execution_config" "ipr_staff_role_condition_config" {
+  realm_id     = "archlinux"
+  alias        = "ipr-staff-role-condition"
+  execution_id = keycloak_authentication_execution.ipr_staff_role_condition.id
+  config = {
+    "condUserRole" = keycloak_role.staff.name
+    "negate"       = "true"
+  }
+}
+
+resource "keycloak_authentication_execution" "ipr_staff_deny_access" {
+  realm_id          = "archlinux"
+  parent_flow_alias = keycloak_authentication_subflow.ipr_staff_check.alias
+  authenticator     = "deny-access-authenticator"
+  requirement       = "REQUIRED"
+  priority          = 9
 }
 
 // Add new custom Reset Credentials flow that asks users to verify 2FA before resetting their password
@@ -1011,6 +1142,58 @@ resource "keycloak_openid_client" "matrix_openid_client" {
 resource "keycloak_openid_user_realm_role_protocol_mapper" "matrix_user_realm_role_mapper" {
   realm_id  = "archlinux"
   client_id = keycloak_openid_client.matrix_openid_client.id
+  name      = "user realms"
+
+  claim_name          = "roles"
+  multivalued         = true
+  add_to_id_token     = true
+  add_to_access_token = false
+}
+
+resource "keycloak_openid_client_scope" "staff_only" {
+  realm_id               = "archlinux"
+  name                   = "staff_only"
+  description            = "Restrict client login to accounts with the Staff role"
+  include_in_token_scope = false
+}
+
+resource "keycloak_openid_client" "matrix_mas_openid_client" {
+  realm_id      = "archlinux"
+  client_id     = "openid_matrix_mas"
+  client_secret = data.external.vault_matrix.result.vault_matrix_mas_openid_client_secret
+
+  name    = "Matrix (MAS)"
+  enabled = true
+
+  access_type           = "CONFIDENTIAL"
+  standard_flow_enabled = true
+  use_refresh_tokens    = false
+  valid_redirect_uris = [
+    "https://auth.matrix.archlinux.org/upstream/callback/01JRBSDQHEHVFY5A90E0R822C6"
+  ]
+
+  backchannel_logout_url              = "https://auth.matrix.archlinux.org/upstream/backchannel-logout/01JRBSDQHEHVFY5A90E0R822C6"
+  backchannel_logout_session_required = true
+}
+
+resource "keycloak_openid_client_default_scopes" "matrix_mas_default_scopes" {
+  realm_id  = "archlinux"
+  client_id = keycloak_openid_client.matrix_mas_openid_client.id
+
+  default_scopes = [
+    "acr",
+    "basic",
+    "email",
+    "profile",
+    "roles",
+    "web-origins",
+    keycloak_openid_client_scope.staff_only.name,
+  ]
+}
+
+resource "keycloak_openid_user_realm_role_protocol_mapper" "matrix_mas_user_realm_role_mapper" {
+  realm_id  = "archlinux"
+  client_id = keycloak_openid_client.matrix_mas_openid_client.id
   name      = "user realms"
 
   claim_name          = "roles"

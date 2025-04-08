@@ -149,34 +149,13 @@ auto_accept_invites:
   only_from_local_users: true
 
 # Login and registration
-registration_shared_secret: "{{ vault_matrix.registration_shared_secret }}"
 macaroon_secret_key: "{{ vault_matrix.macaroon_secret_key }}"
 form_secret: "{{ vault_matrix.form_secret }}"
 
-password_config:
-   enabled: false
-   pepper: "{{ vault_matrix.pepper }}"
-
-oidc_providers:
-  - idp_id: oidc
-    idp_name: "Arch Linux"
-    idp_icon: "mxc://archlinux.org/iQmyhmksPLmphXWFUxiLEwVw"
-    idp_brand: archlinux
-    issuer: "https://accounts.archlinux.org/realms/archlinux"
-    client_id: "openid_matrix"
-    client_secret: "{{ vault_matrix_openid_client_secret }}"
-    scopes: ["openid", "profile", "email", "roles"]
-    allow_existing_users: false
-    enable_registration: true
-    backchannel_logout_enabled: true
-    user_mapping_provider:
-      config:
-        localpart_template: "{{ '{{ user.preferred_username }}' }}"
-        display_name_template: "{{ '{{ user.name | default(user.preferred_username, true) }}' }}"
-        email_template: "{{ '{{ user.email }}' }}"
-    attribute_requirements:
-      - attribute: roles
-        value: "Staff"
+matrix_authentication_service:
+  enabled: true
+  endpoint: http://localhost:8009/
+  secret: "{{ vault_matrix.mas.shared_secret }}"
 
 # Directories
 user_directory:

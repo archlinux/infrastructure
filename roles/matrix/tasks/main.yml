@@ -5,6 +5,13 @@
     domains:
       - "{{ matrix_domain }}"
 
+- name: Create ssl cert for auth
+  include_role:
+    name: certificate
+  vars:
+    domains:
+      - "{{ matrix_auth_domain }}"
+
 - name: Install packages
   pacman:
     name:
@@ -22,6 +29,7 @@
       - libxslt
       - libzip
       - make
+      - matrix-authentication-service
       - nodejs-lts-krypton
       - npm
       - openssl
@@ -166,12 +174,22 @@
   loop:
     - synapse
     - irc
+    - mas
 
 - name: Add synapse postgres user
   postgresql_user:
     login_db: synapse
     user: synapse
     password: '{{ vault_postgres_users.matrix.synapse }}'
+  become: true
+  become_user: postgres
+  become_method: ansible.builtin.su
+
+- name: Add mas postgres user
+  postgresql_user:
+    login_db: mas
+    user: mas
+    password: '{{ vault_postgres_users.matrix.mas }}'
   become: true
   become_user: postgres
   become_method: ansible.builtin.su
@@ -195,6 +213,26 @@
     - worker-media_repository.yaml
   notify:
     - Restart synapse
+
+- name: Install mas config
+  template: src=mas.yaml.j2 dest=/etc/matrix-authentication-service/config.yaml owner=root group=mas mode=0640
+  register: mas_config
+  notify:
+    - Restart mas
+
+- name: Migrate mas database  # noqa no-changed-when
+  command: mas-cli database migrate
+  become: true
+  become_user: mas
+  become_method: ansible.builtin.sudo
+  when: mas_config.changed
+
+- name: Resync mas config  # noqa no-changed-when
+  command: mas-cli config sync --prune
+  become: true
+  become_user: mas
+  become_method: ansible.builtin.sudo
+  when: mas_config.changed
 
 - name: Install draupnir config
   template: src=draupnir.yaml.j2 dest=/etc/synapse/draupnir.yaml owner=root group=synapse mode=0640
@@ -242,7 +280,10 @@
     domain: "{{ matrix_domain }}"
 
 - name: Make nginx log dir
-  file: path=/var/log/nginx/{{ matrix_domain }} state=directory owner=root group=root mode=0755
+  file: path=/var/log/nginx/{{ item }} state=directory owner=root group=root mode=0755
+  loop:
+    - "{{ matrix_domain }}"
+    - "{{ matrix_auth_domain }}"
 
 - name: Set up nginx
   template: src=nginx.d.conf.j2 dest=/etc/nginx/nginx.d/matrix.conf owner=root group=root mode=0640
@@ -305,6 +346,8 @@
     - synapse-worker@federation_reader.service
     - synapse-worker@federation_sender.service
     - synapse-worker@media_repository.service
+    - matrix-authentication-service.service
+    - matrix-authentication-service-worker.service
     - draupnir.service
     - matrix-appservice-irc.service
     - turnserver.service

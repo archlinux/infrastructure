@@ -5,6 +5,16 @@
     enabled: true
     daemon_reload: true
 
+- name: Restart mas
+  systemd_service:
+    name: "{{ item }}"
+    state: restarted
+    enabled: true
+    daemon_reload: true
+  loop:
+    - matrix-authentication-service
+    - matrix-authentication-service-worker
+
 - name: Restart draupnir
   systemd_service:
     name: draupnir
