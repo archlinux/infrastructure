@@ -1,0 +1,26 @@
+- name: Install dependencies
+  pacman: name=git,podman,curl,jq,diffoci state=present
+
+- name: Install gitconfig
+  copy: src=gitconfig dest=/etc/gitconfig owner=root group=root mode=0644
+
+- name: Clone arch-img-repro repo # noqa: latest
+  git: repo=https://gitlab.archlinux.org/archlinux/arch-img-repro.git dest=/opt/arch-img-repro version="{{ arch_img_repro_version }}" force=true
+
+- name: Create symlink for main script
+  file: src=/opt/arch-img-repro/all.sh dest=/usr/local/bin/arch-img-repro.sh owner=root group=root state=link
+
+- name: Create builder user
+  user: name=builder state=present system=true
+
+- name: Set permissions for the builder user on the web dir
+  file: path=/opt/arch-img-repro/web owner=builder group=builder recurse=true
+
+- name: Install systemd services and timers
+  copy: src="{{ item }}" dest="/etc/systemd/system/{{ item }}" owner=root group=root mode=0644
+  loop:
+    - arch-img-repro.service
+    - arch-img-repro.timer
+
+- name: Start and enable systemd timers
+  systemd_service: name=arch-img-repro.timer enabled=true state=started daemon_reload=true

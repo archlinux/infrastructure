@@ -40,4 +40,15 @@ server {
         proxy_set_header    X-Real-IP          $remote_addr;
         proxy_pass http://127.0.0.1:8484;
     }
+{% if arch_img_repro_nginx_location | default(false) %}
+
+    location /images/ {
+        alias /opt/arch-img-repro/web/;
+        charset utf-8;
+    }
+
+    location = /images {
+        return 301 /images/;
+    }
+{% endif %}
 }
