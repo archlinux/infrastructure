@@ -4,7 +4,10 @@
 - name: Install arch
   hosts: all
   remote_user: root
+  become: true
+  gather_facts: false
   roles:
     - install_arch
   vars:
     bootstrap_version: "latest"
+    ansible_ssh_common_args: "-o WarnWeakCrypto=no"
