@@ -48,6 +48,18 @@
   set_fact:
     is_physical_host: "{{ hypervisor_check.rc != 0 }}"
 
+- name: Determine system disks
+  # SATA/SCSI, Xen, VirtIO and NVMe
+  ansible.builtin.command: lsblk --include 8,202,254,259 --nodeps --noheadings --output PATH --sort PATH
+  changed_when: false
+  register: result
+  when: system_disks is undefined
+
+- name: Set determined system disks as fact
+  ansible.builtin.set_fact:
+    system_disks: "{{ result.stdout_lines }}"
+  when: system_disks is undefined
+
 - name: Create partitions
   command: >
     sgdisk
