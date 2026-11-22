@@ -14,6 +14,9 @@ losangeles.mirror.pkgbuild.com
 singapore.mirror.pkgbuild.com
 taipei.mirror.pkgbuild.com
 
+[scaleway]
+warsaw.mirror.pkgbuild.com
+
 [mirrors]
 berlin.mirror.pkgbuild.com
 frankfurt.mirror.pkgbuild.com
@@ -24,6 +27,7 @@ mirror.pkgbuild.com
 singapore.mirror.pkgbuild.com
 taipei.mirror.pkgbuild.com
 umea.mirror.pkgbuild.com
+warsaw.mirror.pkgbuild.com
 
 [fastly_origins]
 mirror.pkgbuild.com
@@ -41,6 +45,7 @@ losangeles.mirror.pkgbuild.com
 singapore.mirror.pkgbuild.com
 taipei.mirror.pkgbuild.com
 umea.mirror.pkgbuild.com
+warsaw.mirror.pkgbuild.com
 
 [archive_mirrors]
 umea.mirror.pkgbuild.com
