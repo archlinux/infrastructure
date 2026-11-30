@@ -6,7 +6,7 @@
   register: git_clone_state
 
 - name: Create bumpbuddy user
-  user: name=bumpbuddy state=present shell=/usr/bin/bash
+  user: name=bumpbuddy state=present system=true
 
 - name: Create clones directory
   file: path=/opt/bumpbuddy/source_repos state=directory mode=0755 owner=bumpbuddy group=bumpbuddy
