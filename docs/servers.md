@@ -92,6 +92,7 @@ So to set up this server from scratch, run:
   - Runs a master [rebuilderd](https://reproducible.archlinux.org) instance
     with these workers:
     - repro4.pkgbuild.com (Proxmox VM with 24vCores and 128G RAM - 4 workers)
+    - repro5.pkgbuild.com (Scaleway Elastic Metal EM-I220-NVMe - 4 workers)
 
 ## secure-runner1.archlinux.org
 

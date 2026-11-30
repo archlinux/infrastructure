@@ -340,6 +340,17 @@
 256 MD5:9d:50:f1:00:20:cd:cd:09:83:73:9e:9a:9d:8a:9e:a6 root@repro4.pkgbuild.com (ED25519)
 3072 MD5:ef:d8:95:ed:fb:da:54:28:00:2f:12:7d:f1:75:21:50 root@repro4.pkgbuild.com (RSA)
 
+# repro5.pkgbuild.com
+256 SHA256:CjeTkhwoYGSO2UO+5E3u6mB75vFCLzrg4YFGvNypERE root@repro5.pkgbuild.com (ECDSA)
+256 SHA256:ZKdOYsx4SmR3sRNcdPwmIKY8phtXuNOmh349Ow4jzqY root@repro5.pkgbuild.com (ED25519)
+512 SHA256:DTw9+qGf5Jvdblt6DM664T9R+/Xa35L1Lxp2EJU4e0k root@repro5.pkgbuild.com (MLDSA44-ED25519)
+3072 SHA256:IMtETcNIcgbiNPnLKq2/ZHw4ehGjgYs9RyDnTDf4LzY root@repro5.pkgbuild.com (RSA)
+
+256 MD5:ee:55:65:6d:b9:5a:eb:29:3e:78:92:6a:8b:4c:dd:af root@repro5.pkgbuild.com (ECDSA)
+256 MD5:ab:b5:49:1e:93:c9:e2:f2:ef:69:52:06:4b:16:0f:d1 root@repro5.pkgbuild.com (ED25519)
+512 MD5:14:a2:39:eb:18:97:4c:d9:14:8d:8d:45:6f:e8:6d:f3 root@repro5.pkgbuild.com (MLDSA44-ED25519)
+3072 MD5:b8:7b:87:41:4e:00:e0:64:34:8a:cd:3e:2b:9a:b1:2a root@repro5.pkgbuild.com (RSA)
+
 # reproducible.archlinux.org
 256 SHA256:Yp3GHPq6GZZWUBv13XPiXciAbDFPH4XnEVHzR3/whUw root@archlinux-packer (ECDSA)
 256 SHA256:iaHMiY0e78zB87AKbPPgy5qa6yquDY7iHWhB2TFxISg root@archlinux-packer (ED25519)
