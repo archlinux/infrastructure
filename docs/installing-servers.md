@@ -7,6 +7,13 @@ rescue system, run the provisioning script:
 ansible-playbook playbooks/tasks/install_arch.yml -l $host
 ```
 
+**Note:** For Scaleway please retrieve the rescue credentials from [the Scaleway
+Console](https://console.scaleway.com/elastic-metal) and reboot to normal mode
+when the installation is done. This may be improved in [the
+future](https://github.com/scaleway/terraform-provider-scaleway/issues/4646).
+The playbook must be invoked with `--extra-var=ansible_user=<username>
+--ask-pass`.
+
 The provisioning script configures a sane basic `systemd` with `sshd`. By
 design, it is NOT idempotent. After the provisioning script has run, it is safe
 to reboot.

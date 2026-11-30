@@ -1,17 +1,42 @@
-- name: Read /etc/motd
-  command: cat /etc/motd
-  register: motd_contents
-  changed_when: motd_contents.stdout | length > 0
+- name: Determine rescue environment
+  ansible.builtin.raw: |
+    set -o errexit
+    if grep -qsF scw.cloud/images/rescue/ /proc/cmdline; then
+      echo -n scaleway
+    elif grep -qsF "Hetzner Rescue" /etc/motd; then
+      echo -n hetzner
+    fi
+  args:
+    executable: /bin/bash
+  changed_when: false
+  register: result
 
-- name: Check whether we're running in Hetzner
-  fail: msg="Not running in rescue system!"
-  when:
-    - "'Hetzner Rescue' not in motd_contents.stdout"
+- name: Set determined rescue environment as fact
+  ansible.builtin.set_fact:
+    rescue_environment: "{{ result.stdout }}"
+
+- name: Abort if we are not running in a rescue environment
+  fail: msg="Not running in rescue environment!"
+  when: rescue_environment is not regex('^(scaleway|hetzner)$')
+
+- name: Prepare Scaleway rescue environment
+  ansible.builtin.raw: |
+    apt-get update
+    # Python 3.8 is installed by default, but Ansible requires Python3.9 or newer
+    apt-get install -y python3.9 btrfs-progs dosfstools zstd
+    update-alternatives --install /usr/bin/python python /usr/bin/python3.9 1
+  args:
+    executable: /bin/bash
+  changed_when: true
+  when: rescue_environment == 'scaleway'
+
+- name: Gather system facts
+  ansible.builtin.gather_facts:
 
 # It sources some files which sets TMPDIR=/tmp/hwc which breaks mkinitcpio
 - name: Remove problematic ~/.bashrc
   file: path=/root/.bashrc state=absent
-  when: "'Hetzner Rescue' in motd_contents.stdout"
+  when: rescue_environment == 'hetzner'
 
 - name: Check if running on a hypervisor
   command: systemd-detect-virt --vm --quiet
@@ -26,7 +51,7 @@
 - name: Create partitions
   command: >
     sgdisk
-      --align-end
+      {{ '--align-end' if rescue_environment != 'scaleway' }}
       --clear
       --new=0:0:+1M --change-name=0:'BIOS boot partition' --typecode=0:ef02
       --new=0:0:+512M --change-name=0:'EFI system partition' --typecode=0:ef00
