@@ -56,7 +56,7 @@ data "scaleway_baremetal_os" "this" {
 }
 
 data "scaleway_baremetal_option" "this" {
-  for_each = toset(local.scaleway_zones)
+  for_each = toset([for server in local.scaleway_servers : server.zone if server.public_bandwidth_1gbps])
 
   name = "Public Bandwidth 1Gbps"
   zone = each.key
@@ -73,8 +73,11 @@ resource "scaleway_baremetal_server" "this" {
   zone        = each.value.zone
   protected   = true
 
-  options {
-    id = data.scaleway_baremetal_option.this[each.value.zone].option_id
+  dynamic "options" {
+    for_each = each.value.public_bandwidth_1gbps ? [data.scaleway_baremetal_option.this[each.value.zone].option_id] : []
+    content {
+      id = options.value
+    }
   }
 
   lifecycle {
