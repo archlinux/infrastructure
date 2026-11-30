@@ -10,6 +10,8 @@ variable "servers" {
     type                = string
     subscription_period = optional(string, "hourly")
     http3               = optional(bool, false)
+    # Order the "Public Bandwidth 1Gbps" option; not every offer supports it
+    public_bandwidth_1gbps = optional(bool, true)
   }))
 
   validation {

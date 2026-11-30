@@ -15,6 +15,7 @@ singapore.mirror.pkgbuild.com
 taipei.mirror.pkgbuild.com
 
 [scaleway]
+repro5.pkgbuild.com
 warsaw.mirror.pkgbuild.com
 
 [mirrors]
@@ -116,6 +117,7 @@ reproducible.archlinux.org
 
 [rebuilderd_workers]
 repro4.pkgbuild.com
+repro5.pkgbuild.com
 
 [memcached]
 wiki.archlinux.org
