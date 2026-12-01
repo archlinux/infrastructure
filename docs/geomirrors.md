@@ -14,6 +14,7 @@ DevOps team maintain a geo mirror across the world. The Geo mirror is public fac
 | https://singapore.mirror.pkgbuild.com/    | Singapore                   |
 | https://taipei.mirror.pkgbuild.com/       | Taipei (Taiwan)             |
 | https://umea.mirror.pkgbuild.com/         | Umea (Sweden)               |
+| https://warsaw.mirror.pkgbuild.com/       | Warsaw (Poland)             |
 
 ## Requirements
 
