@@ -1,343 +1,419 @@
 # accounts.archlinux.org
 256 SHA256:cZIrrAmh0eWRWbH+dKhMa368QgAOcNN8a/9akqmzk1o root@archlinux-packer (ECDSA)
 256 SHA256:vIGpFyvl9XvHn21j952inWYCKoxD4VvuLChD9JgnsrM root@archlinux-packer (ED25519)
+512 SHA256:9K/FSw8LPgY8YrSK/gM243DB7NaB+OXrI/1ImS6FObE root@accounts.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:Qrzu96bHlG/72Cm38bxKns9EWw06GVEcm3GjpjT2ViQ root@archlinux-packer (RSA)
 
 256 MD5:72:01:5a:4a:a8:e9:36:8e:55:ee:16:d7:63:91:09:8d root@archlinux-packer (ECDSA)
 256 MD5:e7:c7:62:0a:d1:b7:24:62:08:15:73:18:9c:9e:5e:a7 root@archlinux-packer (ED25519)
+512 MD5:96:56:27:05:f0:2f:11:46:7f:22:df:56:09:f1:ec:00 root@accounts.archlinux.org (MLDSA44-ED25519)
 3072 MD5:9b:04:00:69:a4:f2:62:c3:80:8e:a8:b1:80:ad:a7:9d root@archlinux-packer (RSA)
 
 # archive.archlinux.org
 256 SHA256:If51DkTftUpDAFz65totgDfTd/ddu/2w/RBZIHtY74U root@gemini.archlinux.org (ECDSA)
 256 SHA256:wUrJYf9+zOpIEUQ3ndgarK0PjzPICa1frmu7mpL4e14 root@gemini.archlinux.org (ED25519)
+512 SHA256:ap3r+K2EAPD6t+V8BlsFH+qASzrCEWXNAK1Hki1rX/Y root@archive.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:Rltnuln3bjsHJwVbys/LnYCj7hO6srPoa15JP8QhmlQ root@gemini.archlinux.org (RSA)
 
 256 MD5:aa:b6:75:97:e1:82:7f:25:16:3c:85:ca:2f:78:97:ee root@gemini.archlinux.org (ECDSA)
 256 MD5:44:f5:60:54:d7:a7:b7:6d:fd:69:35:05:8f:4e:a5:0f root@gemini.archlinux.org (ED25519)
+512 MD5:2b:d5:d1:31:fe:e6:79:b1:35:ff:ff:65:64:49:6f:0f root@archive.archlinux.org (MLDSA44-ED25519)
 3072 MD5:20:2f:93:37:ae:33:e6:3e:9f:74:b6:57:c9:f3:58:9e root@gemini.archlinux.org (RSA)
 
 # archlinux.org
 256 SHA256:9nc3jaxyh21w+HVT1Xo0/ujMx7/qWKguqcSiDX7jrA0 root@archlinux-packer (ECDSA)
 256 SHA256:nxDSSxkjiccOuzBmqSvsd07WIO/ySIlOMlBxQiTWFaE root@archlinux-packer (ED25519)
+512 SHA256:Ayms70G4CJxH2FB8+RoGmyzSTIlhkwyOhPclNI2NhRY root@archlinux.org (MLDSA44-ED25519)
 3072 SHA256:JrVqWHWZHttME6OE+NNp6ZY+v3rE0W2AwNuZlH8Lghc root@archlinux-packer (RSA)
 
 256 MD5:81:86:7f:cf:87:66:59:78:17:a5:c3:03:ad:70:24:9c root@archlinux-packer (ECDSA)
 256 MD5:ed:cf:e6:86:fa:8c:96:a2:b4:ce:bd:c3:73:9f:f9:fb root@archlinux-packer (ED25519)
+512 MD5:f9:34:6c:89:ac:ba:6a:31:94:18:b3:81:ac:ea:27:bc root@archlinux.org (MLDSA44-ED25519)
 3072 MD5:26:d2:ca:46:64:20:69:1d:f2:e2:80:95:84:c2:9b:7e root@archlinux-packer (RSA)
 
 # aur.archlinux.org
 256 SHA256:uTa/0PndEgPZTf76e1DFqXKJEXKsn7m9ivhLQtzGOCI root@archlinux-packer (ECDSA)
 256 SHA256:RFzBCUItH9LZS0cKB5UE6ceAYhBD5C8GeOBip8Z11+4 root@archlinux-packer (ED25519)
+512 SHA256:Ssq0HCXnrSZy/KgWQXAKFikxJ1E4T9cfOW3kymadiIg root@aur.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:5s5cIyReIfNNVGRFdDbe3hdYiI5OelHGpw2rOUud3Q8 root@archlinux-packer (RSA)
 
 256 MD5:22:13:f2:18:8e:d7:b5:a9:35:1f:cb:08:36:32:e6:89 root@archlinux-packer (ECDSA)
 256 MD5:f6:38:f7:d3:26:dd:8f:70:fb:7e:59:5b:52:54:5f:d6 root@archlinux-packer (ED25519)
+512 MD5:9d:df:1e:5d:cd:a9:57:02:55:41:a4:c7:df:4b:a3:55 root@aur.archlinux.org (MLDSA44-ED25519)
 3072 MD5:f7:3e:6c:e7:8d:8e:f3:30:b4:a9:3d:ff:04:1a:65:76 root@archlinux-packer (RSA)
 
 # bastion.archlinux.org
 256 SHA256:zDFP2d9JLEOA9o+Mu9vYHmzy8BfN3nbcRHUmfGxlb0o root@bastion.archlinux.org (ECDSA)
 256 SHA256:n4+Ei4BbO/EzaYNJ89KU0yhw/B0okT5Mub9JeqyxGm0 root@bastion.archlinux.org (ED25519)
+512 SHA256:zpCyywdKoFJA6F99jhncsUbvAw9tcmwTNZPMwAUNt3g root@bastion.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:9F7nqtQclJRZWqW4lLqZhwL++m8nk2bgQwOd7cjDRV8 root@bastion.archlinux.org (RSA)
 
 256 MD5:ac:ed:78:4a:33:64:94:81:37:3d:b2:65:ae:03:3f:b5 root@bastion.archlinux.org (ECDSA)
 256 MD5:51:2c:aa:37:0f:76:d1:ef:b6:16:28:e1:8b:47:38:d4 root@bastion.archlinux.org (ED25519)
+512 MD5:0f:9f:ce:a8:5d:e1:0f:5e:41:e3:00:b6:73:a4:b4:d7 root@bastion.archlinux.org (MLDSA44-ED25519)
 3072 MD5:ac:9b:19:cf:c9:45:f3:d4:7b:b7:8d:8c:cd:ae:8f:eb root@bastion.archlinux.org (RSA)
 
 # bbs.archlinux.org
 256 SHA256:N35ylQxDBW9lohn+NBxcG8aW8Qfz2+nMYN+mnaojzgg root@archlinux-packer (ECDSA)
 256 SHA256:xEiyFiCkC9L5iU53Hozm4mjdGgFI48+L4NK4Bx2EjA4 root@archlinux-packer (ED25519)
+512 SHA256:/1kauZwn3iimoABqavgrKqcwBzXFXJWYQ14fRG/Ck0Q root@bbs.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:vrhtwTx01ZHvE4it9mpxdRsuXrdxAf0YySqCYoXetHs root@archlinux-packer (RSA)
 
 256 MD5:35:0e:ba:2e:0d:6d:a2:7e:e0:c2:c0:5e:1f:4a:95:1f root@archlinux-packer (ECDSA)
 256 MD5:46:23:93:5c:db:68:8e:a3:0a:eb:cb:18:13:94:73:dc root@archlinux-packer (ED25519)
+512 MD5:d1:6c:93:53:2f:23:eb:bf:45:27:6e:b2:b6:4b:d5:b8 root@bbs.archlinux.org (MLDSA44-ED25519)
 3072 MD5:13:8f:2f:f6:c6:90:10:6b:ee:e8:66:e5:60:ef:d8:f8 root@archlinux-packer (RSA)
 
 # berlin.mirror.pkgbuild.com
 256 SHA256:9JhHUiQoJFLRbM9B2UKFK/2uUxup9ql1qr+Q8z7R81E root@berlin.mirror.pkgbuild.com (ECDSA)
 256 SHA256:dx50UCAvPFkqYO46wEOKRnSFZd91lwPUwNyCDuB052g root@berlin.mirror.pkgbuild.com (ED25519)
+512 SHA256:DPRe3RPq6bvmZ24ycKbqwx8FUoH8fBFv5yTPuf3hAmk root@berlin.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:/nGIRBMZLf6k3TjTixay/+rSqj+jlxwNJPTREj+PVsg root@berlin.mirror.pkgbuild.com (RSA)
 
 256 MD5:45:ec:26:fc:40:10:c4:1b:66:80:13:b3:33:27:59:32 root@berlin.mirror.pkgbuild.com (ECDSA)
 256 MD5:e5:c3:36:f3:27:80:be:db:78:3f:1a:e4:db:2a:c6:f4 root@berlin.mirror.pkgbuild.com (ED25519)
+512 MD5:68:4c:12:83:73:6b:d3:86:5e:d7:98:44:02:a1:b4:55 root@berlin.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:b2:00:98:43:63:b8:71:87:f1:d5:4e:4b:55:30:68:f1 root@berlin.mirror.pkgbuild.com (RSA)
 
 # bugbuddy.archlinux.org
 256 SHA256:W48E9liL/BWU71lLYZJhlS8AGZR1pM7H77O0zFkbnnE root@archlinux-packer (ECDSA)
 256 SHA256:uQhXRN2O7Az5leFjhEcaKiHOk6/Rx+h8J2XIzf/VzlQ root@archlinux-packer (ED25519)
+512 SHA256:js/Zl997yDLlFKNPtPCF0tq3p7vALqqcXtQCkrZwgC8 root@bugbuddy.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:S4ASUzOKMIpkVMwtrcIhJZprajE5JE/Aq/P/tAphqOY root@archlinux-packer (RSA)
 
 256 MD5:6d:35:ad:ef:f6:2c:ca:ad:7f:75:bb:36:60:ad:aa:cd root@archlinux-packer (ECDSA)
 256 MD5:02:38:35:e8:5c:62:dc:56:29:be:fb:1c:96:2c:17:4c root@archlinux-packer (ED25519)
+512 MD5:73:45:ab:f7:e5:51:d8:c3:f1:9f:ee:f3:e8:eb:46:d3 root@bugbuddy.archlinux.org (MLDSA44-ED25519)
 3072 MD5:0a:a1:a1:44:4e:65:8b:10:f3:54:83:eb:17:41:f1:0c root@archlinux-packer (RSA)
 
 # build.archlinux.org
 256 SHA256:h/9vac9LT+cI3VvXbO+BeN4s75GkEeqLDw1ucK61VpQ root@build.archlinux.org (ECDSA)
 256 SHA256:OyJ47eAF9V3nQU70BFpCkrSjSXNApNdTdy5DrEbly2I root@build.archlinux.org (ED25519)
+512 SHA256:WnAVWed6Az3SngTlLA3U8SyZ67Y3HnnAhA310ZEI7vk root@build.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:tKHdMeKtQuX42AoRhfvkECjaVhcVYKlL1Rvdo+upd4E root@build.archlinux.org (RSA)
 
 256 MD5:a4:b9:26:2d:49:de:a1:d5:47:83:47:5a:a8:10:f9:62 root@build.archlinux.org (ECDSA)
 256 MD5:7b:38:67:01:59:c8:a7:b3:66:ec:78:df:ec:dd:30:72 root@build.archlinux.org (ED25519)
+512 MD5:df:fd:d3:88:92:67:d1:d1:62:52:ab:fd:ca:4f:91:2d root@build.archlinux.org (MLDSA44-ED25519)
 3072 MD5:f2:6a:ba:b0:53:9b:d4:73:83:21:d6:76:0f:70:71:72 root@build.archlinux.org (RSA)
+
+# buildbtw.archlinux.builders
+256 SHA256:JxkvBSuooObOHLCWs5u9OzFDkEAjr/djsW9CYTU7hhk root@packer-base-image (ECDSA)
+256 SHA256:2+fmsxJphmAcuePLsgJjru53qJZQuRiJcY9OEyEc+OI root@packer-base-image (ED25519)
+512 SHA256:PJWxrLAgzmQ2ftjqJleQK4pHZUccmZup4wpggbHcs7s root@buildbtw.archlinux.builders (MLDSA44-ED25519)
+3072 SHA256:t9Pnh4u+zYYtk3yjBNlo77D+q7JhV8QEUJIAjnylmhc root@packer-base-image (RSA)
+
+256 MD5:c3:81:2b:fd:44:c7:0d:8e:51:ab:fd:e0:af:9a:2c:9e root@packer-base-image (ECDSA)
+256 MD5:a2:4b:3d:55:82:35:b1:e5:fe:28:47:18:f1:f3:70:64 root@packer-base-image (ED25519)
+512 MD5:4d:26:a9:62:41:6b:a9:2b:72:33:54:b3:82:98:1a:c0 root@buildbtw.archlinux.builders (MLDSA44-ED25519)
+3072 MD5:b2:51:d3:50:2f:53:0f:0b:07:c5:b3:ab:94:9a:ca:26 root@packer-base-image (RSA)
 
 # buildbtw.archlinux.org
 256 SHA256:SiynQaNLUDzByl2sIqNNtsnJ/CBVJBT9DJ4lg2a7+48 root@packer-base-image (ECDSA)
 256 SHA256:37WKyLulkMglXtgSR7F7J9OO/yY9OJBiMwKvogJiulA root@packer-base-image (ED25519)
+512 SHA256:Xyg8QCfhqSkTBEEl2BndUZ10xmI0dRVRe6c7If1ZV5U root@buildbtw.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:bMp4n62+UWO1UB1dbakkt0id8TetKHUg1QcZTF9A1Cc root@packer-base-image (RSA)
 
 256 MD5:0a:19:08:42:09:6d:65:3c:21:7d:ee:95:7f:ee:75:85 root@packer-base-image (ECDSA)
 256 MD5:06:a9:00:bb:1c:ec:d4:0c:5a:59:a8:a7:14:b7:40:68 root@packer-base-image (ED25519)
+512 MD5:48:44:d2:6d:a3:72:b5:55:61:92:76:ec:17:53:a6:bc root@buildbtw.archlinux.org (MLDSA44-ED25519)
 3072 MD5:16:21:2a:ab:b8:d0:59:c7:0b:29:16:d6:4f:7c:f0:bf root@packer-base-image (RSA)
 
 # buildbtw.archlinux.review
-256 SHA256:/oB6umIss0t3iZZe6IHQYB2A9Do/hZIQrJm6iu5dt38 root@packer-base-image (ECDSA)
-256 SHA256:LXVEkd1wbZIKzxfGGUhCAV2H8Cgmms0kLjbTcyUK9TQ root@packer-base-image (ED25519)
-3072 SHA256:4GSNQgx4LTXOAMiFzS4lBy/Urqv6lwzQKk7/4WWzDxs root@packer-base-image (RSA)
+256 SHA256:6w36phbxOoWP3v4+6KK3FwdGKDvHkhW6wYjqjB34HTU root@packer-base-image (ECDSA)
+256 SHA256:IQmZJv2x3CWLQ8kAMB9Ck9X6CfoR/xfoR8mGAew3Afw root@packer-base-image (ED25519)
+512 SHA256:4Cw6ezyNUf7ysvXEEi81nnyYfW0zsZnDhzXi6ghIv3I root@buildbtw.archlinux.review (MLDSA44-ED25519)
+3072 SHA256:D3fz/3ZueVBYFwRfcPleDZBcwiGaO7C32EXo7KNg3gc root@packer-base-image (RSA)
 
-256 MD5:23:49:77:84:e5:59:1c:c6:df:26:51:0e:30:64:13:d2 root@packer-base-image (ECDSA)
-256 MD5:80:3b:e6:7a:57:e3:67:97:ad:86:49:26:7c:ec:ba:c3 root@packer-base-image (ED25519)
-3072 MD5:18:02:55:3c:f3:a8:05:2f:99:34:db:69:a3:60:e1:ec root@packer-base-image (RSA)
-
-# buildbtw.archlinux.builders
-256 SHA256:5XC5wjav7UBYkxiowfdNP+zN+XCAWWnvzPrSnpb7ZqE root@packer-base-image (ECDSA)
-256 SHA256:ZKKSE40g0DyYKu3VovvnwOLaqksZvG1xb+8eb0GpVbQ root@packer-base-image (ED25519)
-3072 SHA256:wYsOzTF01SYxTNE8Cfma66CtbVL9gb/Ihzk+DPIWQpM root@packer-base-image (RSA)
-
-256 MD5:e9:aa:43:47:88:f4:15:34:41:26:6f:ad:83:e1:2e:65 root@packer-base-image (ECDSA)
-256 MD5:65:b5:35:4a:e1:9d:8c:9e:86:fc:17:aa:64:df:a0:d2 root@packer-base-image (ED25519)
-3072 MD5:68:32:0e:a8:4b:c4:dd:9a:69:cd:51:01:70:e5:9d:df root@packer-base-image (RSA)
+256 MD5:11:62:12:9f:6d:97:f5:6e:02:a3:f2:39:eb:4f:07:44 root@packer-base-image (ECDSA)
+256 MD5:9e:45:32:51:0b:29:3d:a1:3d:25:3f:69:6d:61:82:86 root@packer-base-image (ED25519)
+512 MD5:99:54:76:8c:14:0d:0c:ae:d9:eb:80:30:9e:ce:a6:2c root@buildbtw.archlinux.review (MLDSA44-ED25519)
+3072 MD5:1b:bb:52:72:52:65:bc:28:b4:01:92:75:49:cd:aa:e5 root@packer-base-image (RSA)
 
 # bumpbuddy.archlinux.org
 256 SHA256:LrJ6gz7Sz03ypKIOEQnxbeP7XmzqoxY3exDoGXx1QeA root@archlinux-packer (ECDSA)
 256 SHA256:AoEF7EsR7k8rOiYF1usjqJNR2/EvUGDpnKD5/tRG9NA root@archlinux-packer (ED25519)
+512 SHA256:RcxtS6XOBW3AU8p205zQNau/wcdRRDeZ3GFbkdzXvZA root@bumpbuddy.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:gwzPf9U3XW+78tn7zV6oLB7AMwFwnB3er0pQE4joqwY root@archlinux-packer (RSA)
 
 256 MD5:28:2b:62:63:8e:04:63:9e:c9:29:2c:6c:74:b8:32:87 root@archlinux-packer (ECDSA)
 256 MD5:07:d1:b1:78:2f:eb:68:be:d2:bd:cc:59:35:f9:92:0b root@archlinux-packer (ED25519)
+512 MD5:0e:8e:d9:28:b4:ca:a0:bf:b4:fa:12:c5:b6:f8:1d:70 root@bumpbuddy.archlinux.org (MLDSA44-ED25519)
 3072 MD5:95:a1:aa:0d:f0:c1:c0:c8:80:cc:d7:a9:d4:52:6c:44 root@archlinux-packer (RSA)
 
 # codesearch.archlinux.org
-256 SHA256:p2IYCVI1XmChkd8Xppai0F6O41JC70pqXDz1y1ZvYt8 codesearch.archlinux.org (ECDSA)
-256 SHA256:2RXjkHaOAbiP6pyQBuLJyLfX7D8vfE/33bg0jbFgctc codesearch.archlinux.org (ED25519)
-3072 SHA256:eFruN8EPHshIYaGwWrcnQJ60c7ipEJgTzOhqdPe5zws codesearch.archlinux.org (RSA)
+256 SHA256:p2IYCVI1XmChkd8Xppai0F6O41JC70pqXDz1y1ZvYt8 root@codesearch.archlinux.org (ECDSA)
+256 SHA256:2RXjkHaOAbiP6pyQBuLJyLfX7D8vfE/33bg0jbFgctc root@codesearch.archlinux.org (ED25519)
+512 SHA256:1TjADY5r2ib6Tok7iCyNGwVVmj/Bk7lGXRcV4RCJlBw root@codesearch.archlinux.org (MLDSA44-ED25519)
+3072 SHA256:eFruN8EPHshIYaGwWrcnQJ60c7ipEJgTzOhqdPe5zws root@codesearch.archlinux.org (RSA)
 
-256 MD5:48:00:ee:e7:23:c2:e1:25:50:98:f9:e6:80:a7:4a:6a codesearch.archlinux.org (ECDSA)
-256 MD5:95:fe:cc:17:e7:b2:7f:97:b6:6d:94:45:f5:a7:49:7c codesearch.archlinux.org (ED25519)
-3072 MD5:e5:47:20:1e:2a:d7:23:60:be:38:98:87:c1:b3:cb:ab codesearch.archlinux.org (RSA)
+256 MD5:48:00:ee:e7:23:c2:e1:25:50:98:f9:e6:80:a7:4a:6a root@codesearch.archlinux.org (ECDSA)
+256 MD5:95:fe:cc:17:e7:b2:7f:97:b6:6d:94:45:f5:a7:49:7c root@codesearch.archlinux.org (ED25519)
+512 MD5:3e:6b:04:ef:d0:4e:a3:e1:68:5f:5f:48:e4:d0:c5:42 root@codesearch.archlinux.org (MLDSA44-ED25519)
+3072 MD5:e5:47:20:1e:2a:d7:23:60:be:38:98:87:c1:b3:cb:ab root@codesearch.archlinux.org (RSA)
 
 # dashboards.archlinux.org
 256 SHA256:b9dVKP5g+tEvBDxSVeDy5st0K/3MrlHqoIZreusIag8 root@archlinux-packer (ECDSA)
 256 SHA256:DvYeApOHuG/tZDiWHwAoOkY5ayT0S32fbCyJEMMCJ0M root@archlinux-packer (ED25519)
+512 SHA256:ONXpePArY9ScLylLUpeAQGOji0zmIalsqylTvrj+hj8 root@dashboards.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:wqlRFmjOSlBuIbYMxCaSF0rmZ/dk322rS12rjXX+qqY root@archlinux-packer (RSA)
 
 256 MD5:da:b1:48:49:e4:78:e0:d4:88:01:be:20:cd:11:b9:1f root@archlinux-packer (ECDSA)
 256 MD5:5b:6b:10:c6:78:b3:ad:cf:0b:3f:84:e4:24:7b:92:5a root@archlinux-packer (ED25519)
+512 MD5:33:0e:62:18:12:ec:35:77:24:61:04:13:46:13:3a:6d root@dashboards.archlinux.org (MLDSA44-ED25519)
 3072 MD5:2c:88:5f:24:07:2a:63:ef:86:27:1b:f1:18:2d:fe:dd root@archlinux-packer (RSA)
 
 # debuginfod.archlinux.org
 256 SHA256:64Tuq5ZDPuHQYVlvpY/RqNN4EZCgOw0SLWwU8esFF10 root@archlinux-packer (ECDSA)
 256 SHA256:h3PoOLj4fBkElmcwBa146uHFsggXl8hSgDUYQrpjJ9o root@archlinux-packer (ED25519)
+512 SHA256:CYBTlVOZBr25yRWAlHmi+wJhcNhORaaekKgl+d+juYU root@debuginfod.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:9j0GGtHsWWlbDH0COPinY02QeS+ykl40LCSKnuGDVRc root@archlinux-packer (RSA)
 
 256 MD5:ce:c1:de:8d:6e:fd:13:de:0e:82:08:1f:29:76:41:6d root@archlinux-packer (ECDSA)
 256 MD5:32:66:ec:d5:e2:75:66:c7:0d:a7:8a:8c:17:ba:dc:4b root@archlinux-packer (ED25519)
+512 MD5:74:a6:0c:c2:8b:5e:9f:38:2e:89:7d:f8:98:3c:61:c9 root@debuginfod.archlinux.org (MLDSA44-ED25519)
 3072 MD5:b2:79:fd:7c:e7:4f:2f:62:2f:17:71:21:d2:94:2d:2a root@archlinux-packer (RSA)
 
 # finance.archlinux.org
 256 SHA256:fvM7ycP9uauP2cEK7UALk6llsxPQjFqXtGJyIyosYcs root@packer-base-image (ECDSA)
 256 SHA256:oAF+he6rCWPxhcElZ5y2luErkvQv2AeYFN06njaHW98 root@packer-base-image (ED25519)
+512 SHA256:jmJHOClKnbbiXDo7F4VcCD5ouQAcUqJ4AVwUqeEfrFc root@finance.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:jqZSx5kN71bu1n6qeM37IoYwJVOe81hd/Hh1/NeYeTo root@packer-base-image (RSA)
 
 256 MD5:b5:8b:bb:9b:d7:4e:8b:0a:d1:c2:e1:e1:e0:f7:fd:9d root@packer-base-image (ECDSA)
 256 MD5:10:de:6d:e2:b3:bb:dd:27:9e:c3:a1:d5:52:f6:79:d2 root@packer-base-image (ED25519)
+512 MD5:42:1b:98:b9:c2:ba:ee:28:f2:c9:34:e9:90:61:f0:2c root@finance.archlinux.org (MLDSA44-ED25519)
 3072 MD5:b0:ff:6d:29:b4:91:a7:03:a5:09:89:38:d6:85:d4:32 root@packer-base-image (RSA)
 
 # frankfurt.mirror.pkgbuild.com
 256 SHA256:VIbire3ek5TUMOFgLAO/hQV9FG5/OYWSJif0CziS/CI root@runner3.archlinux.org (ECDSA)
 256 SHA256:gWeV6cBQPoe6hrqtItOVhv9Wr7Awnzgt1YcnzcmArJM root@runner3.archlinux.org (ED25519)
+512 SHA256:g8EZGcvFoA8NY0rF3a38Xm111T+nNCCrnElEH5inR+k root@frankfurt.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:Ke3/DVYRlx8EA/JzmdD4evxbyVwPQ3rQAroGkmScpRs root@runner3.archlinux.org (RSA)
 
 256 MD5:54:d3:ac:fa:52:e6:38:be:09:5c:51:c4:5c:3f:0e:d4 root@runner3.archlinux.org (ECDSA)
 256 MD5:fe:fc:6f:0f:0f:5e:76:25:ed:ac:6d:f1:5d:22:94:13 root@runner3.archlinux.org (ED25519)
+512 MD5:3b:31:d1:9e:b7:3e:8c:57:ce:68:a9:4c:64:4a:f8:e0 root@frankfurt.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:92:43:38:30:47:11:2a:a3:df:2d:df:93:ce:3f:cc:d8 root@runner3.archlinux.org (RSA)
 
 # gitlab.archlinux.org
 256 SHA256:ZHy7zbNNwKHukTEyFcAT2Ns+mT/wlc2vAjJULnlOroE root@gitlab.archlinux.org (ECDSA)
 256 SHA256:KD3Og7bPg9glmODrqUKN0r3Jl18pQ0OVp2MT7xv/bm8 root@gitlab.archlinux.org (ED25519)
+512 SHA256:PHB8jHQ/TjT+2PuxWxim6xbKLNwH/bC54gH+eriwSD0 root@gitlab.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:2R7QoVWeZ2DpKEsZBgVKUieM+9TQu6g9N62CIJCyVtc root@gitlab.archlinux.org (RSA)
 
 256 MD5:a7:df:ab:0d:bc:7c:11:c7:26:b8:c2:59:63:06:95:10 root@gitlab.archlinux.org (ECDSA)
 256 MD5:2d:bb:6a:c6:7d:88:16:94:04:8c:67:59:22:d8:c9:c6 root@gitlab.archlinux.org (ED25519)
+512 MD5:39:63:01:c9:9e:04:15:21:99:fa:99:80:e3:69:ed:19 root@gitlab.archlinux.org (MLDSA44-ED25519)
 3072 MD5:8b:84:e2:0e:a6:be:d6:aa:6c:2f:ec:89:4d:db:21:bf root@gitlab.archlinux.org (RSA)
 
 # gluebuddy.archlinux.org
 256 SHA256:Y7pKFVFPyk11342/vbPx7G/oOBJMOuT2NpVn5sCNGu4 root@archlinux-packer (ECDSA)
 256 SHA256:Ps4iPggiQbEis2m/RhcmVl+7rjvoOZp8Yr0uV3FJC9c root@archlinux-packer (ED25519)
+512 SHA256:DYtGdM6693hT4ZisIpOh4ZQiACRh+7Z09y59kqcxX8s root@gluebuddy.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:3uiGaWronYWQzaSjh74c/6ZOHk7t+WO4RvrH09TDWl8 root@archlinux-packer (RSA)
 
 256 MD5:6a:55:6b:55:f2:d5:bb:60:25:33:91:a0:bd:a7:e0:07 root@archlinux-packer (ECDSA)
 256 MD5:a1:cc:9d:47:09:dc:25:78:9c:28:8e:5d:43:f0:29:89 root@archlinux-packer (ED25519)
+512 MD5:6f:7f:0f:16:61:86:e0:e1:15:84:c3:b7:ca:64:e7:02 root@gluebuddy.archlinux.org (MLDSA44-ED25519)
 3072 MD5:09:8b:88:fc:d9:84:80:89:73:b1:be:81:48:e8:d9:f8 root@archlinux-packer (RSA)
 
 # homedir.archlinux.org
 256 SHA256:j7PC/+H3R4buq32hZZjsoLumNlBJ+Qiw7IZSL7yjn+k root@archlinux-packer (ECDSA)
 256 SHA256:RPB4mVNaSndrR8PydmsAKJvLpIFm+s4w4MEHYDPOqBM root@archlinux-packer (ED25519)
+512 SHA256:bvzy5wE23/vQThZY9W5pI+WfZbOE9Z/G62pd8AHfJPo root@homedir.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:sTcibF9dz2CgFfY6a0pUBPZd6G9P9zFtoWbMuDNdJrk root@archlinux-packer (RSA)
 
 256 MD5:f9:bc:d6:b3:77:07:d0:80:d6:47:0f:b4:94:fe:35:e4 root@archlinux-packer (ECDSA)
 256 MD5:e2:34:b1:dc:24:00:45:08:4a:62:48:17:b2:69:23:2d root@archlinux-packer (ED25519)
+512 MD5:5c:3e:d7:71:fb:23:67:eb:52:aa:c4:ca:89:61:19:6a root@homedir.archlinux.org (MLDSA44-ED25519)
 3072 MD5:50:c8:93:43:05:d5:73:a4:84:b1:07:66:a7:20:a5:79 root@archlinux-packer (RSA)
 
 # johannesburg.mirror.pkgbuild.com
 256 SHA256:j+KFyl+/+j6zJl+8pCIuxtSwMBSjB/ML+/6uKLic0uA root@berlin.mirror.pkgbuild.com (ECDSA)
 256 SHA256:b45bryKqRdwKlKncW8LhjIh/hCuiRvJhrYibvfzLklo root@berlin.mirror.pkgbuild.com (ED25519)
+512 SHA256:pRpPwXKrXyKgxtI6YqmDFdO3kCIIR1TvmO1FXRWUV9M root@johannesburg.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:5fZ94GNqIclcqZaqrRXP80bn79kpgrzpnx8FRE0Utdo root@berlin.mirror.pkgbuild.com (RSA)
 
 256 MD5:4e:79:fb:2a:5e:80:82:33:ff:df:13:4a:b1:fe:21:b5 root@berlin.mirror.pkgbuild.com (ECDSA)
 256 MD5:dc:1f:bc:82:8b:b5:0c:1d:ea:9f:f6:4f:3a:b0:f6:e7 root@berlin.mirror.pkgbuild.com (ED25519)
+512 MD5:2e:bf:0c:85:49:04:40:90:b2:a5:59:5e:d3:5a:52:11 root@johannesburg.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:60:2b:e6:6c:32:f2:55:9d:16:00:6e:7e:83:f5:35:de root@berlin.mirror.pkgbuild.com (RSA)
 
 # lists.archlinux.org
 256 SHA256:vdEZ5/6Xxd7Azjzaf5xz5kfzQrWcq1raz5cFAIclooE root@archlinux-packer (ECDSA)
 256 SHA256:iCeRz+2HK7heoapDRscHpgbEX4cbem1BZpWzrAoOxTQ root@archlinux-packer (ED25519)
+512 SHA256:IzGroXkmPAgxLvEzCmFC+GpRNsaFZWuQMbHV8X6v/o0 root@lists.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:sqUYYmrNXzYPL5TtsBsTnaANsZ/P7miyCAIkt0YWfBg root@archlinux-packer (RSA)
 
 256 MD5:ca:3e:2d:aa:8a:4b:71:3a:18:22:59:0f:6e:ff:ae:5d root@archlinux-packer (ECDSA)
 256 MD5:a8:d3:f8:42:ff:ae:7d:71:1b:fe:93:4b:f7:df:38:5f root@archlinux-packer (ED25519)
+512 MD5:16:5e:63:c1:5d:19:60:50:39:7b:f9:83:68:4f:0c:14 root@lists.archlinux.org (MLDSA44-ED25519)
 3072 MD5:51:ea:a4:ec:76:87:ee:89:e7:3a:fc:80:ea:fe:2d:9c root@archlinux-packer (RSA)
 
 # london.mirror.pkgbuild.com
 256 SHA256:nV6DcJxhmdL7pW/NBGFBdlkgr3kR7steSifyE0SAp/o root@archlinux (ECDSA)
 256 SHA256:lUy7cN8+reHUVfR5/L79HcjyUYGIty/lZym3OSx1x7A root@archlinux (ED25519)
+512 SHA256:9bddQc1v17n0tTKIqxIY0R5uozss8Obl4aYhzbGB7qw root@london.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:KDneiTz4xCynWVBX+IixTwdKvkGE3ftPVqktrv2Ob/k root@archlinux (RSA)
 
 256 MD5:0c:05:09:df:41:f9:a8:56:b5:4b:cc:7e:de:cb:15:83 root@archlinux (ECDSA)
 256 MD5:01:04:d4:d0:94:01:39:29:c8:56:63:95:94:43:4f:b3 root@archlinux (ED25519)
+512 MD5:37:f4:d4:6e:81:b5:e1:d5:d4:e4:ab:dc:c5:c5:51:47 root@london.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:32:84:33:41:0a:63:29:53:e9:76:ce:e6:4c:c0:ee:14 root@archlinux (RSA)
 
 # losangeles.mirror.pkgbuild.com
 256 SHA256:muYxlT3BFUsI0ce3ifsjPpM9Mj4S8ONS81qd6rm1+Bw root@losangelees.mirror.pkgbuild.com (ECDSA)
 256 SHA256:yrp2Lu50VSNyisFMUWAwjdIvgZ7S4DIO1sq/QwqOLp8 root@losangelees.mirror.pkgbuild.com (ED25519)
+512 SHA256:awqtutpG3Pq6oKJWaiFh1y9uHJTKZDW4IdMJi3Hus4o root@losangeles.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:Sx7aOOI1ibk4vN9V0GbyCl9ZLKw+mRBbjkSxbHoeM4I root@losangelees.mirror.pkgbuild.com (RSA)
 
 256 MD5:b9:56:bf:e8:ee:2b:b7:5e:1c:ac:29:00:a8:bd:2d:6f root@losangelees.mirror.pkgbuild.com (ECDSA)
 256 MD5:80:d9:9e:4c:97:41:f4:7f:de:f5:2a:b8:e8:7c:c7:e3 root@losangelees.mirror.pkgbuild.com (ED25519)
+512 MD5:42:99:54:27:13:15:c0:33:a9:9b:61:32:c3:3e:6c:ea root@losangeles.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:0c:54:8a:90:24:b3:13:49:e9:7d:77:dc:77:c1:46:51 root@losangelees.mirror.pkgbuild.com (RSA)
 
 # mail.archlinux.org
 256 SHA256:IbQnu28PPf6iZnr6DPwzITD4o2DznYMO6j0mkjZXasE root@archlinux-packer (ECDSA)
 256 SHA256:O+88oCLCsdC0DWs6TY7IABiPRyrnh60XUPIzFRSatqE root@archlinux-packer (ED25519)
+512 SHA256:tf4CK+IHBxtJdOkth0c8TmUXK7NvTxwkOhAm13vgG38 root@mail.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:9+28nPjF/dqmWnwuubJ3/9qLERhNTK6Kewj5XvoXPOk root@archlinux-packer (RSA)
 
 256 MD5:14:36:a5:f5:92:18:b6:c2:7e:20:30:e7:12:db:8e:d3 root@archlinux-packer (ECDSA)
 256 MD5:dd:20:c1:f1:f2:fa:70:86:3a:e2:39:86:b1:01:2f:61 root@archlinux-packer (ED25519)
+512 MD5:b6:fd:03:58:c8:19:50:1b:35:34:b1:c6:a1:9a:2b:49 root@mail.archlinux.org (MLDSA44-ED25519)
 3072 MD5:b6:14:30:bd:fe:43:46:6a:20:a2:8b:b0:aa:d4:35:19 root@archlinux-packer (RSA)
 
 # man.archlinux.org
 256 SHA256:fL79NVaEiwXGfUhTXWLkue/D1seSADYbui+jwQ2dvW0 root@archlinux-packer (ECDSA)
 256 SHA256:qnuyQJXOuk5VuN7xfainNcgyAzCc1rKjYKyTKvEd0HE root@archlinux-packer (ED25519)
+512 SHA256:xY34Zk/Sjgu4XBlpwUtcuqdeUD1pei1h1KRqLcRUfoE root@man.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:mI+a0Bi94vDqlXC8jPQToFriA9NwB2YkKsVtcjFceUE root@archlinux-packer (RSA)
 
 256 MD5:23:b4:2d:ff:10:b1:80:43:52:d0:8d:9f:ae:dd:36:0d root@archlinux-packer (ECDSA)
 256 MD5:d1:af:34:47:0c:90:9d:d7:fb:fd:47:e1:b3:97:ac:9b root@archlinux-packer (ED25519)
+512 MD5:5c:66:15:21:56:d2:90:55:e1:44:05:b1:60:73:21:e9 root@man.archlinux.org (MLDSA44-ED25519)
 3072 MD5:56:0e:71:f1:5f:73:7b:e9:0e:b8:06:60:03:ec:a0:52 root@archlinux-packer (RSA)
 
 # matrix.archlinux.org
 256 SHA256:+v4KFzSadzQmENY2HvHpn8Zse0opJc7FaixR7/K3y0Y root@archlinux-packer (ECDSA)
 256 SHA256:VigYxZuQefSI199wIdIN/uqW8O7EdBpCi0CNLoEXhqA root@archlinux-packer (ED25519)
+512 SHA256:9j1xus1+SF1SFF9pfNO9J0WIkT7VB8tUPTc+T6I/Rus root@matrix.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:T1mdF5eG+v04RdZC8LTqWi+sOPRMfnvvhHSb0+YkftY root@archlinux-packer (RSA)
 
 256 MD5:91:ec:f7:c6:67:24:78:f5:63:2e:26:ae:b1:49:db:25 root@archlinux-packer (ECDSA)
 256 MD5:f6:40:bf:89:89:1a:dc:50:86:d6:0d:cc:d4:ae:15:a1 root@archlinux-packer (ED25519)
+512 MD5:bc:c0:fe:6f:c5:1a:ef:86:ce:29:1b:32:0d:44:ca:00 root@matrix.archlinux.org (MLDSA44-ED25519)
 3072 MD5:db:7c:b7:7b:d6:4a:d9:9f:aa:84:ba:17:e1:a1:d8:b0 root@archlinux-packer (RSA)
 
 # md.archlinux.org
 256 SHA256:vYhOL93Q0MSdaSD7PoW30twqhW6JwhO/5ylyQ9sYzhU root@archlinux-packer (ECDSA)
 256 SHA256:x/WWvtqZx4HZtxyWmXihvcFRAvZTlWAUbeHxyYzxEZU root@archlinux-packer (ED25519)
+512 SHA256:PuOH1LLTnNnnIyeNQhDGRhBZUQjJGhcbP3O39h9NFDI root@md.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:d3PQVarjHA2iuopomsGtK26hMG5h6JN4+Lt+X8WdMis root@archlinux-packer (RSA)
 
 256 MD5:29:95:e6:56:59:36:d6:f9:05:ca:3b:13:38:79:70:48 root@archlinux-packer (ECDSA)
 256 MD5:35:57:8e:de:29:d4:76:7a:3b:b6:57:ff:c3:2f:9d:e0 root@archlinux-packer (ED25519)
+512 MD5:5f:c3:00:a0:78:c7:f8:a6:13:33:59:5b:2b:73:5f:70 root@md.archlinux.org (MLDSA44-ED25519)
 3072 MD5:0d:cb:e7:c6:38:c1:c9:bd:6f:74:9e:bf:f1:3f:9c:f5 root@archlinux-packer (RSA)
 
 # mirror.pkgbuild.com
 256 SHA256:6hikXsqiWU9Oqf7FSsi2iBgeeiL8/hifuaFpotiGz4U root@archlinux-packer (ECDSA)
 256 SHA256:9DRt6iig/Tbp5Ak6JQLX+yCvD1kNGntOwMy8Q5Ay1uA root@archlinux-packer (ED25519)
+512 SHA256:HZRD7FKnET2fhME4NArB7PfUX5ihLLGRLMmV+wYFYzk root@mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:A3N51G7w6kDu0pv32XWq1LHfWPaT/uycPUnjPG2rzKs root@archlinux-packer (RSA)
 
 256 MD5:01:70:82:56:f5:54:7a:1e:0a:40:c8:80:3c:ab:5b:92 root@archlinux-packer (ECDSA)
 256 MD5:b1:3d:ca:c4:29:fe:f5:5b:73:82:53:74:6e:29:8f:8e root@archlinux-packer (ED25519)
+512 MD5:95:4a:8b:0e:1c:1f:67:14:34:5b:c6:ed:bd:ff:b1:3d root@mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:07:7a:32:43:ed:0f:0f:a0:d1:83:68:8b:05:ee:21:71 root@archlinux-packer (RSA)
 
 # monitoring.archlinux.org
 256 SHA256:1I/bXyYNz6SaTQGMbLNKFqIaZnCNDRkESUtuEajDBRM root@archlinux-packer (ECDSA)
 256 SHA256:qP4/EGCgt+ItETolw7yHXPvXeE57aynnIHMlou0MGXs root@archlinux-packer (ED25519)
+512 SHA256:ELBsE2JN8I8bBKE+m/w16uNYXcR0xNRyXz0wBp7AbdI root@monitoring.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:Tmp4L2e/OLwYqe2xpBbl+7dHaDNg61PGEcuM+VEdDd0 root@archlinux-packer (RSA)
 
 256 MD5:65:79:5e:df:63:f1:9b:4f:46:f2:ce:71:86:89:31:73 root@archlinux-packer (ECDSA)
 256 MD5:fe:a1:ab:4d:f6:5d:76:f9:a3:99:be:fd:51:ee:77:ed root@archlinux-packer (ED25519)
+512 MD5:cb:d9:76:1a:64:2c:26:8d:1c:2d:f3:27:54:0b:bd:6e root@monitoring.archlinux.org (MLDSA44-ED25519)
 3072 MD5:ad:ee:a6:6d:b7:9b:f0:f7:78:9f:df:b4:53:2e:5f:9f root@archlinux-packer (RSA)
 
 # mumble.archlinux.org
 256 SHA256:+Kb9ZYX3TBuzq0zsenFFxCkP4V72a6sn6GNt6iPZaoo root@archlinux-packer (ECDSA)
 256 SHA256:emrNzCZ+aasNz8C6kcDl/jPYWgqDq4Yl4Epzvw3KPc4 root@archlinux-packer (ED25519)
+512 SHA256:WWgSr7+KCuMbb+Y6E07pAT7fj2L5fjJStnlKeJ7XIvM root@mumble.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:VCqfjI+1rtVXQNkEK2Tk3Sj6iIHlB0jfFGKXt0T+kUA root@archlinux-packer (RSA)
 
 256 MD5:7a:96:1c:78:49:5d:e6:79:89:e8:c3:41:cc:cb:86:04 root@archlinux-packer (ECDSA)
 256 MD5:a7:3c:5a:11:e8:35:7c:6d:7e:4f:1c:69:2f:27:02:6f root@archlinux-packer (ED25519)
+512 MD5:de:dd:91:b4:9b:db:0e:3c:52:23:49:a5:9d:d0:2b:18 root@mumble.archlinux.org (MLDSA44-ED25519)
 3072 MD5:36:0e:0b:00:ca:ea:e9:70:f8:00:96:0c:63:e1:0c:19 root@archlinux-packer (RSA)
 
 # opensearch.archlinux.org
 256 SHA256:Fq62NmjmKfqHPvXk4t983pikezNWbGUokYoGljjTRlo root@archlinux-packer (ECDSA)
 256 SHA256:9BrCmtZiltz907mhTMA/5UVxy1Uwjmb+eN5yjbcVt2c root@archlinux-packer (ED25519)
+512 SHA256:Eg/GVUo3q/OycutCHOkPk/I9lp3POu/WXBA/+PEuXME root@opensearch.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:EpjAs3u1WeJnK544tQmjmWqUwDBFAOpcYcC5ivPM5hQ root@archlinux-packer (RSA)
 
 256 MD5:90:f9:fb:08:c2:9a:ff:36:e3:a1:d4:e1:74:d7:b2:55 root@archlinux-packer (ECDSA)
 256 MD5:18:a1:76:01:9d:7a:63:14:00:99:0a:fe:6f:0b:e0:c8 root@archlinux-packer (ED25519)
+512 MD5:cf:88:0c:61:38:1f:1c:99:73:37:c8:1a:c5:c8:58:d1 root@opensearch.archlinux.org (MLDSA44-ED25519)
 3072 MD5:fd:a7:f9:8f:dc:6b:c0:b7:da:27:ce:88:a7:0c:a9:5e root@archlinux-packer (RSA)
 
 # phrik.archlinux.org
 256 SHA256:qL+sG+DBwRKII1uPVcFHKQUfQNd7sW0x6iop6/Ki1Og root@archlinux-packer (ECDSA)
 256 SHA256:N/10emsEK4rDl/ADEmchwisFzYIwBpekyk3iwdw8gOE root@archlinux-packer (ED25519)
+512 SHA256:DW/wdAMy+NZwMlGxaYmvXDnk7zFeBJvcb0y34s4VTLc root@phrik.archlinux.org (MLDSA44-ED25519)
 2048 SHA256:DW3nnZrrGJ6ooYn/o0PLCoIIvT3hQHlVaKBSvLYjBnk root@archlinux-packer (RSA)
 
 256 MD5:2d:01:de:73:08:02:f4:53:8e:8a:80:68:89:34:47:1b root@archlinux-packer (ECDSA)
 256 MD5:50:a6:e6:e3:f2:61:a7:bf:be:3a:99:98:a1:e7:f2:b0 root@archlinux-packer (ED25519)
+512 MD5:f4:c9:ac:d6:33:61:ad:af:7f:e5:fd:bb:93:4b:00:a6 root@phrik.archlinux.org (MLDSA44-ED25519)
 2048 MD5:c5:13:b6:de:e2:65:4c:61:44:2a:8f:bd:54:ab:da:ea root@archlinux-packer (RSA)
 
 # quassel.archlinux.org
 256 SHA256:6R/QeftShOHt3pcrkyibS8hlP4Akej9/OHS3GUZcsX0 root@archlinux-packer (ECDSA)
 256 SHA256:naWqwEwCYYmrgvf49im0YumIhJ2I+VroqPRQCRvttUY root@archlinux-packer (ED25519)
+512 SHA256:8TyrRl3ZXIsvMQVTJhVDfdn3epZZ8L5Cxtm7RNyeuwk root@quassel.archlinux.org (MLDSA44-ED25519)
 2048 SHA256:c8J8ZaNaHKa+N/dKFXED0eI0/snLytZgHfR5YEA04YA root@archlinux-packer (RSA)
 
 256 MD5:b3:26:f9:1f:c3:68:e1:f7:ca:9f:32:e5:21:6d:ea:89 root@archlinux-packer (ECDSA)
 256 MD5:15:45:eb:91:69:df:c3:6d:9f:99:b9:13:02:94:a6:ac root@archlinux-packer (ED25519)
+512 MD5:c6:96:ec:9b:d3:13:2a:c8:3e:2f:02:a9:fc:8c:c6:cc root@quassel.archlinux.org (MLDSA44-ED25519)
 2048 MD5:ca:2f:cf:5c:4d:ec:75:c3:71:76:d6:b7:b9:fa:aa:32 root@archlinux-packer (RSA)
 
 # redirect.archlinux.org
 256 SHA256:JaUkz0eOofslq9BVifMx8c6sapM/DSig9zrVyFqrHD4 root@archlinux-packer (ECDSA)
 256 SHA256:sUcgzScFlMByQKLW2IDYBc2m6EvLXzM6KVa2mzls3TA root@archlinux-packer (ED25519)
+512 SHA256:QB/7LE6ufT2PSP2PuxvGSMUg+atqtyBAvx2tcdIRsNo root@redirect.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:yUn8pVpioFsltzFKA2cImHb6UnD63pCOCiJsP5OFLBQ root@archlinux-packer (RSA)
 
 256 MD5:b1:f5:78:51:c5:50:5e:25:73:68:fc:80:53:25:94:ba root@archlinux-packer (ECDSA)
 256 MD5:5a:49:d5:f3:00:ca:49:17:d8:cc:3e:84:1d:60:be:06 root@archlinux-packer (ED25519)
+512 MD5:5e:f0:07:f5:7b:60:7a:46:50:37:d8:b7:7e:9f:56:19 root@redirect.archlinux.org (MLDSA44-ED25519)
 3072 MD5:1e:52:48:56:d3:13:20:e5:02:4f:10:1b:af:27:e5:c7 root@archlinux-packer (RSA)
 
 # repos.archlinux.org
 256 SHA256:uR8mRzpo828jM6U1jmdBxXvHEiDbuNSwpLur5odBrRA root@repos.archlinux.org (ECDSA)
 256 SHA256:JApvSFU4OvaafW5ebe3ktmlp41WSsOffCkOBvtdNeDU root@repos.archlinux.org (ED25519)
+512 SHA256:M9DlAaNGarc5jkf6U0OeKcG4p79LO/fXjnN/juUtDlg root@repos.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:wlSAfyb4o94izuemzbOILFeVPgDZd0Y9n890gq1pyxY root@repos.archlinux.org (RSA)
 
 256 MD5:55:ee:72:27:c3:9d:f0:c3:89:b4:24:ff:75:dd:60:bf root@repos.archlinux.org (ECDSA)
 256 MD5:90:98:6c:ee:72:b5:a6:dc:bf:ae:12:39:2e:99:b2:c4 root@repos.archlinux.org (ED25519)
+512 MD5:47:3f:21:c1:0c:9b:a0:a5:f9:04:6a:63:6a:fc:52:fb root@repos.archlinux.org (MLDSA44-ED25519)
 3072 MD5:48:53:1e:51:81:7f:40:fd:ee:7c:dc:06:7c:98:a3:9e root@repos.archlinux.org (RSA)
 
 # repro4.pkgbuild.com
 256 SHA256:OYEQvCD+cjMC5wm/Fm+uQAJf3Lh2k5YtPHnhNw5Na3w root@repro4.pkgbuild.com (ECDSA)
 256 SHA256:eoo6mKNJtfDEKjRVi2iY5/OGiRNtBIunTZH+Xy0MYdU root@repro4.pkgbuild.com (ED25519)
+512 SHA256:Pke2mt0J/eeUHg8/DYhczBtGg2fGyfBweOBu3dZ8LCE root@repro4.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:Bjz/fViJH6lJSEonwTmhBmIDAAqoBZ/4c8P71f+Gev0 root@repro4.pkgbuild.com (RSA)
 
 256 MD5:9c:98:f0:17:e8:f6:c6:96:d9:e7:e9:e1:bb:3f:ef:86 root@repro4.pkgbuild.com (ECDSA)
 256 MD5:9d:50:f1:00:20:cd:cd:09:83:73:9e:9a:9d:8a:9e:a6 root@repro4.pkgbuild.com (ED25519)
+512 MD5:e2:13:42:96:8b:de:38:72:4c:ed:28:21:bc:1c:2b:a3 root@repro4.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:ef:d8:95:ed:fb:da:54:28:00:2f:12:7d:f1:75:21:50 root@repro4.pkgbuild.com (RSA)
 
 # repro5.pkgbuild.com
@@ -354,90 +430,121 @@
 # reproducible.archlinux.org
 256 SHA256:Yp3GHPq6GZZWUBv13XPiXciAbDFPH4XnEVHzR3/whUw root@archlinux-packer (ECDSA)
 256 SHA256:iaHMiY0e78zB87AKbPPgy5qa6yquDY7iHWhB2TFxISg root@archlinux-packer (ED25519)
+512 SHA256:W/v1TFmN+9qHDa9Ksut50nuwdNYPp2Y9gCMqY7Bu34o root@reproducible.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:PJdfY4CN2PwjwfS3OKHDUsadw6tE34dijV41j6vun5A root@archlinux-packer (RSA)
 
 256 MD5:a5:9a:16:cc:8b:eb:c4:70:b1:86:17:9b:a8:46:e7:4b root@archlinux-packer (ECDSA)
 256 MD5:1c:37:46:02:c8:ea:3a:dd:5e:41:66:05:5e:18:27:6a root@archlinux-packer (ED25519)
+512 MD5:4d:af:5e:2c:e7:91:7e:ff:b2:a5:ec:89:80:10:2c:bb root@reproducible.archlinux.org (MLDSA44-ED25519)
 3072 MD5:42:0a:57:89:2a:ae:e6:c5:c1:ae:6a:a2:bd:3d:5f:dc root@archlinux-packer (RSA)
 
 # runner2.archlinux.org
 256 SHA256:OT6Hka6fe7G20Q8wd2mpBEv9xqpMZRZBWKmxDyuJgis root@runner2.archlinux.org (ECDSA)
 256 SHA256:cuk1NZp68ztM2nNwum1G6LMtNaEFEchePOqRtC/X5ns root@runner2.archlinux.org (ED25519)
+512 SHA256:M9EVEXQ6mQDUewhr9dTvN2voELb+InbJfmYFT836ymE root@runner2.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:0PBWVuTPebgylAsgj3RSS1tN6DDP6GFywxRKmgF7g8c root@runner2.archlinux.org (RSA)
 
 256 MD5:78:ce:d9:90:d3:51:9f:bd:bd:a4:d5:ac:61:0c:ab:f2 root@runner2.archlinux.org (ECDSA)
 256 MD5:63:08:80:89:a1:47:a1:92:dc:ce:d9:76:f5:2d:3f:f3 root@runner2.archlinux.org (ED25519)
+512 MD5:9e:eb:70:87:01:22:be:5a:e0:d4:dc:78:a9:0c:9d:70 root@runner2.archlinux.org (MLDSA44-ED25519)
 3072 MD5:14:4b:59:cb:44:e7:e5:5d:c3:43:69:29:18:1d:a8:68 root@runner2.archlinux.org (RSA)
 
 # secure-runner1.archlinux.org
 256 SHA256:vOiB1q11CrqLrxaXXRtqrtpxkG/M6RXbTesgezgGqSE root@secure-runner1.archlinux.org (ECDSA)
 256 SHA256:DU8wC9mn3jYj2rnBQgITkT33UquGI5vy+9r1jeNZRjM root@secure-runner1.archlinux.org (ED25519)
+512 SHA256:aysx572vFlGso7t8+RV0QLdhQbBZmspAyHHwOWGHr6I root@secure-runner1.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:1mVxhKUw4m0y5EhoO0DOVd1SR3OhHWktgHaO2ad/F50 root@secure-runner1.archlinux.org (RSA)
 
 256 MD5:80:da:33:3c:01:d8:f2:36:ac:34:ed:13:d9:ea:49:0e root@secure-runner1.archlinux.org (ECDSA)
 256 MD5:ae:29:1d:79:35:95:58:df:fe:0b:3a:d7:0e:78:21:83 root@secure-runner1.archlinux.org (ED25519)
+512 MD5:3a:5b:cd:1b:f8:33:cd:80:f5:01:d5:e3:86:53:6e:0a root@secure-runner1.archlinux.org (MLDSA44-ED25519)
 3072 MD5:e2:d2:34:cb:4d:d4:03:da:02:00:14:79:25:03:0c:00 root@secure-runner1.archlinux.org (RSA)
 
 # security.archlinux.org
 256 SHA256:vIZnpAn/xjyw0tHPImNWvpEf27FaaGVVfvc7PQBpQHQ root@archlinux-packer (ECDSA)
 256 SHA256:Ly8nOHcI1YL0XHZLVk0nznT3ReISvLNRG2oNYCnnpd4 root@archlinux-packer (ED25519)
+512 SHA256:vOWYArvNJdOPHcPTfmSbORSjSM7K3t2ozCJFKx2xKUw root@security.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:xrzF3yYdzkzMZzK8AKrs8Bkk+MglQdDSOSJ8phrLQW0 root@archlinux-packer (RSA)
 
 256 MD5:f7:aa:5b:b2:2c:49:3c:03:9c:35:c7:5f:4d:50:52:a6 root@archlinux-packer (ECDSA)
 256 MD5:9e:30:b4:b8:91:f0:e2:4c:ff:c5:54:9a:73:b0:17:76 root@archlinux-packer (ED25519)
+512 MD5:62:d9:a0:4b:c4:ab:b6:0d:4b:d1:a7:52:ff:5f:b2:ff root@security.archlinux.org (MLDSA44-ED25519)
 3072 MD5:bf:05:ec:33:54:26:58:51:a8:20:a5:c2:35:55:f8:bd root@archlinux-packer (RSA)
 
 # singapore.mirror.pkgbuild.com
 256 SHA256:LSUXjSTRHUTH5Gl8T6GPvc6Sg+NWfNX22q3PxinS71Q root@berlin.mirror.pkgbuild.com (ECDSA)
 256 SHA256:bAPb6KsJ5lHFeahmcNhxHmpq+XGVOheNew7vtqDn3B0 root@berlin.mirror.pkgbuild.com (ED25519)
+512 SHA256:/vmUx1YrqYGw79Of/LkJ68OmpfuEDOuM+f59p5BOnas root@singapore.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:34S6b4ai52JdJrptW4wdn+W8C6YLiiVAmRGIlUnoSi4 root@berlin.mirror.pkgbuild.com (RSA)
 
 256 MD5:78:6f:84:4f:de:5d:06:8c:a0:2c:35:04:f8:a8:b4:b4 root@berlin.mirror.pkgbuild.com (ECDSA)
 256 MD5:c2:6f:2f:38:0f:da:e5:28:23:3a:db:7b:35:ef:d3:55 root@berlin.mirror.pkgbuild.com (ED25519)
+512 MD5:b1:35:75:67:d0:0c:e9:df:8d:90:36:14:de:b5:03:b9 root@singapore.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:9d:48:af:44:43:de:18:2a:f3:00:da:df:9c:29:3e:ce root@berlin.mirror.pkgbuild.com (RSA)
 
 # state.archlinux.org
 256 SHA256:uR7EDdVrvkZf43eNmumOeu2MeZn4oMB39ad9kHoobkk root@archlinux-packer (ECDSA)
 256 SHA256:Ydzb7NVfbhdfyNXoylx4qWsIS3dJ8oHS+8FDVsZBQPE root@archlinux-packer (ED25519)
+512 SHA256:f7bYLg8OL4Ns9X8ttsck93jojLKhlrCxJ8V5XDbP8LM root@state.archlinux.org (MLDSA44-ED25519)
 2048 SHA256:DkhVdErKxbYKsrLMaKrxUilkTi7VUHpdXzi3JhT4/t4 root@archlinux-packer (RSA)
 
 256 MD5:56:0e:32:49:23:93:29:73:c2:e2:a3:af:38:19:50:e5 root@archlinux-packer (ECDSA)
 256 MD5:2b:7f:a8:75:ef:38:e3:c3:f7:2e:ea:9e:73:fd:3e:d5 root@archlinux-packer (ED25519)
+512 MD5:5c:8d:4c:49:6d:ed:f0:7b:ff:28:e4:89:d8:1d:8d:8d root@state.archlinux.org (MLDSA44-ED25519)
 2048 MD5:f8:a9:75:e2:99:4f:ae:2b:70:72:a2:ae:9e:fb:f1:a2 root@archlinux-packer (RSA)
 
 # taipei.mirror.pkgbuild.com
 256 SHA256:3q4IRQW0LCmZrJeAO7CceSKY6hkkYFJf4ghQ/wZQ7us root@berlin.mirror.pkgbuild.com (ECDSA)
 256 SHA256:FTwMI+mK2nTB1DKwgn14h9KdPjYLm1xa6DrNn5JFbBY root@berlin.mirror.pkgbuild.com (ED25519)
+512 SHA256:9zoKAy2W0oYO6ktI3U0RGAEN/QGAU3cp1CQivjF7OYE root@taipei.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:7kFwvEXKl0jZ1fuUg0BgKfsU5nWGqLK5EUNwKRWDsB0 root@berlin.mirror.pkgbuild.com (RSA)
 
 256 MD5:9a:98:dc:ec:0e:bd:97:cc:ff:6c:f4:a2:6d:90:0a:22 root@berlin.mirror.pkgbuild.com (ECDSA)
 256 MD5:3d:57:53:1f:40:55:45:4c:fe:7f:2a:ff:c0:f1:e8:8c root@berlin.mirror.pkgbuild.com (ED25519)
+512 MD5:d4:a8:68:42:b5:68:ab:03:8f:04:6d:65:9c:1f:35:85 root@taipei.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:b2:99:5a:20:14:89:33:99:a8:c2:43:e5:74:5f:a9:3d root@berlin.mirror.pkgbuild.com (RSA)
 
 # test.pkgbuild.com
 256 SHA256:TCZ/Sc9wwT07JeRac+6SKX+4kaMEY7im3ks+yN8psS8 root@packer-base-image (ECDSA)
 256 SHA256:HBn7REBiIdA4Sdz0DtD86c+6/sSlHQ5+fvqRrbyDLUs root@packer-base-image (ED25519)
+512 SHA256:uGWC+Xt3WnCyQWYs4GpTcsjJ91HvL+BMBX2UEsJSNlQ root@test.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:dDYubn7hvHhXMx9k7Zm5smTQAZWBITo/fOPGvUeVZPk root@packer-base-image (RSA)
 
 256 MD5:17:22:e2:fb:23:c2:15:a1:da:5e:f8:2d:75:6f:14:dd root@packer-base-image (ECDSA)
 256 MD5:c7:20:df:a2:2b:48:d8:30:95:27:9e:d5:e7:c4:da:1e root@packer-base-image (ED25519)
+512 MD5:3f:6c:4b:ec:26:dd:28:72:7d:6e:25:5e:56:dc:a9:b8 root@test.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:46:2f:72:bb:6c:3d:14:84:0d:e2:0a:81:c4:a4:15:9b root@packer-base-image (RSA)
 
 # umea.mirror.pkgbuild.com
 256 SHA256:Wwc6qaze+FEelZAFe6am9OQg+80WjGJ6t6kO5BViTdo root@umea.mirror.pkgbuild.com (ECDSA)
 256 SHA256:EB46Oyv17rJcGtokQh5bNcyBNjDtnnU9Ut07fTZPR4k root@umea.mirror.pkgbuild.com (ED25519)
+512 SHA256:mPiespO3PX1JQsBRpq/L84vrYSAJugiSGxhqNQwI/Po root@umea.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 SHA256:ECZFeCqbbxqJNs9uMTWiGoNjDgXkwQ9KoMTqwFSc82g root@umea.mirror.pkgbuild.com (RSA)
 
 256 MD5:65:e3:3c:4d:3c:01:aa:7a:37:5d:b4:a2:1d:ab:11:bb root@umea.mirror.pkgbuild.com (ECDSA)
 256 MD5:ba:e8:8b:48:34:7b:30:7d:34:e0:9c:d7:1c:55:d9:31 root@umea.mirror.pkgbuild.com (ED25519)
+512 MD5:f8:89:66:9e:8d:1a:a6:ca:d0:e0:1d:3d:4e:20:03:cd root@umea.mirror.pkgbuild.com (MLDSA44-ED25519)
 3072 MD5:e2:74:16:0f:59:17:4a:3f:16:e8:fe:8a:3e:16:57:39 root@umea.mirror.pkgbuild.com (RSA)
+
+# warsaw.mirror.pkgbuild.com
+256 SHA256:nD80+NbmdnMw2cS//zi4CNG90OPM3aRIeFBuc5wy4Dw root@warsaw.mirror.pkgbuild.com (ECDSA)
+256 SHA256:OuBJAa0G2MZyANQlH5yl/ameGTkOF99U7tkmmpYHHJw root@warsaw.mirror.pkgbuild.com (ED25519)
+512 SHA256:YZU2e3/v9kJpygPFyyWZCoTTG0Oki/khj5WKA2o9RMo root@warsaw.mirror.pkgbuild.com (MLDSA44-ED25519)
+3072 SHA256:GK+K37wTiTfVP6b3ng2XsoP7DmBCtLmcoHqcKPuEuS8 root@warsaw.mirror.pkgbuild.com (RSA)
+
+256 MD5:b0:8b:2d:71:2d:e0:21:d6:b4:fc:c4:29:cb:11:32:51 root@warsaw.mirror.pkgbuild.com (ECDSA)
+256 MD5:5f:d7:ea:8a:a2:16:cb:2f:f9:97:ed:87:6b:9e:ff:32 root@warsaw.mirror.pkgbuild.com (ED25519)
+512 MD5:c9:c3:09:33:84:88:b4:b0:00:78:86:42:8f:70:61:83 root@warsaw.mirror.pkgbuild.com (MLDSA44-ED25519)
+3072 MD5:eb:8e:db:5d:b5:ac:c2:f1:05:7c:13:b4:ef:ce:c3:35 root@warsaw.mirror.pkgbuild.com (RSA)
 
 # wiki.archlinux.org
 256 SHA256:26K98Dg4laIWFt++vxGPiANR6w+AvxgQUTb1TzeLilY root@archlinux-packer (ECDSA)
 256 SHA256:rRzytaydRgwVjifkE+QURI9ezl9JnRRjmXMjLKfzPO4 root@archlinux-packer (ED25519)
+512 SHA256:Z9VjHGsqNLC8hxjCdOx1EelX7G1sWqkSabd6dWG0tvA root@wiki.archlinux.org (MLDSA44-ED25519)
 3072 SHA256:kvE+19HTCY7D3ZdVN/VpPIKJywe3zE27H2Me98NMmq8 root@archlinux-packer (RSA)
 
 256 MD5:66:2d:77:84:ad:e4:9d:ef:2e:5e:50:41:f3:67:f1:f6 root@archlinux-packer (ECDSA)
 256 MD5:9b:ea:d8:3a:1a:54:48:36:f5:90:06:b8:10:f7:62:0f root@archlinux-packer (ED25519)
+512 MD5:02:a1:e8:b3:1f:27:b7:45:9b:ff:ec:5a:cb:c7:20:2d root@wiki.archlinux.org (MLDSA44-ED25519)
 3072 MD5:59:c0:3d:76:36:73:87:f6:f6:37:64:17:0f:ea:8c:7b root@archlinux-packer (RSA)
 
