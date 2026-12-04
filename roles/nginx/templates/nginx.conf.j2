@@ -112,6 +112,7 @@ http {
     ssl_certificate_cache max=2;
     acme_issuer letsencrypt {
         uri         https://acme-v02.api.letsencrypt.org/directory;
+        account_key ecdsa:384;
         contact     webmaster@archlinux.org;
         state_path  /var/lib/nginx/acme;
 

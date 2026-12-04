@@ -25,7 +25,7 @@ server {
     access_log   /var/log/nginx/{{ public_domain }}/access.log main;
     error_log    /var/log/nginx/{{ public_domain }}/error.log;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 
