@@ -1,4 +1,3 @@
-mirror_domain: mirror.pkgbuild.com
 archweb_mirrorcheck_locations: [20, 21]
 
 ipv4_address: "78.46.209.220"

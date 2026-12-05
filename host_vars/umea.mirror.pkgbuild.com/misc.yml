@@ -1,4 +1,3 @@
-mirror_domain: "umea.mirror.pkgbuild.com"
 archive_domain: "umea.archive.pkgbuild.com"
 archweb_mirrorcheck_locations: [24, 25]
 ipv4_address: "194.71.11.121"
