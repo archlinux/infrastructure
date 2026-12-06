@@ -1,0 +1,10 @@
+ipv4_address: 151.115.99.223
+ipv6_address: 2001:bc8:1f90:1f:1623:f2ff:fef0:d2a0
+network_interface: eno12399np0
+rebuilderd_workers:
+  - repro51
+  - repro52
+  - repro53
+  - repro54
+wireguard_address: 10.0.0.62
+wireguard_public_key: AIY37GXkhNaT4u4yAKMC9SRI99SkrHAKfUjpCOPVFQQ=
