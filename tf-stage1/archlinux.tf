@@ -664,15 +664,6 @@ resource "hcloud_zone_rrset" "archlinux_page_archinstall_cname" {
   ]
 }
 
-resource "hcloud_zone_rrset" "pkgbuild_com_teapot_mirror_cname" {
-  zone = hcloud_zone.pkgbuild_com.name
-  name = "teapot.mirror"
-  type = "CNAME"
-  records = [
-    { value = "t.sni.global.fastly.net." },
-  ]
-}
-
 resource "hcloud_zone_rrset" "pkgbuild_com_fastly_mirror_cname" {
   zone = hcloud_zone.pkgbuild_com.name
   name = "fastly.mirror"
