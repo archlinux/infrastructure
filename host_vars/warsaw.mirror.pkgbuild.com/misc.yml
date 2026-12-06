@@ -1,5 +1,4 @@
 mirror_domain: warsaw.mirror.pkgbuild.com
-dhcp: true
 ipv4_address: 151.115.97.254
 ipv6_address: 2001:bc8:1f90:e:569f:35ff:fe17:f6c6
 network_interface: eno1
