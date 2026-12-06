@@ -7,8 +7,6 @@ ipv6_netmask: /64
 ipv6_gateway: fe80::1
 ipv6_ignore_ra: true
 network_interface: enp3s0
-system_disks:
-  - /dev/vda
 
 wireguard_address: 10.0.0.50
 wireguard_public_key: E4L+960hnziPxdmp5yPLEN/J53tUqy23wg1g+N1+xx0=

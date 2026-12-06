@@ -10,9 +10,6 @@ ipv6_address: "2a01:4f8:222:174c::1"
 ipv6_netmask: "/64"
 ipv4_gateway: "213.133.111.1"
 ipv6_gateway: "fe80::1"
-system_disks:
-  - /dev/nvme0n1
-  - /dev/nvme1n1
 fail2ban_jails:
   sshd: true
   postfix: false

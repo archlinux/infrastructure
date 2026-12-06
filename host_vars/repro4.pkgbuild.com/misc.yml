@@ -10,8 +10,6 @@ network_interface: ens19
 # systemd-resolved uses TFO if possible, so this must be disabled for
 # DNS to work reliably.
 network_disable_ipv4_tcp_fast_open: true
-system_disks:
-  - /dev/sda
 configure_network: true
 
 rebuilderd_workers:

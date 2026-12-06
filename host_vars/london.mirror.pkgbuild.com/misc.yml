@@ -8,7 +8,7 @@ ipv6_netmask: "/64"
 ipv6_gateway: "fe80::fcff:ffff:feff:ffff"
 network_interface: "enX0"
 system_disks:
-  - /dev/xvda1
+  - /dev/xvda
 extra_disks:
   - /dev/xvdb
 wireguard_address: 10.0.0.43
