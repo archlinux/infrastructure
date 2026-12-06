@@ -1,11 +1,11 @@
 data "external" "vault_fastly" {
-  program = ["${path.module}/../misc/get_key.py", "${path.module}/../group_vars/all/vault_fastly.yml",
-    "vault_fastly_api_key",
+  program = ["${path.module}/../misc/get_key.py", "${path.module}/../misc/vaults/vault_fastly.yml",
+    "fastly_terraform_api_key",
   "--format", "json"]
 }
 
 provider "fastly" {
-  api_key = data.external.vault_fastly.result.vault_fastly_api_key
+  api_key = data.external.vault_fastly.result.fastly_terraform_api_key
 }
 
 resource "fastly_service_vcl" "fastly_mirror_pkgbuild_com" {
