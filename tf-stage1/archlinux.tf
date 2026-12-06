@@ -147,10 +147,6 @@ locals {
       server_type = "cx33"
       domain      = "debuginfod"
     }
-    "discourse.sandbox.archlinux.org" = {
-      server_type = "cx33"
-      domain      = "discourse.sandbox"
-    }
     "finance.archlinux.org" = {
       server_type = "cx23"
       domain      = "finance"
