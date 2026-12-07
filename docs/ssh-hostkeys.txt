@@ -406,13 +406,15 @@
 2048 MD5:f8:a9:75:e2:99:4f:ae:2b:70:72:a2:ae:9e:fb:f1:a2 root@archlinux-packer (RSA)
 
 # taipei.mirror.pkgbuild.com
-256 SHA256:3q4IRQW0LCmZrJeAO7CceSKY6hkkYFJf4ghQ/wZQ7us root@berlin.mirror.pkgbuild.com (ECDSA)
-256 SHA256:FTwMI+mK2nTB1DKwgn14h9KdPjYLm1xa6DrNn5JFbBY root@berlin.mirror.pkgbuild.com (ED25519)
-3072 SHA256:7kFwvEXKl0jZ1fuUg0BgKfsU5nWGqLK5EUNwKRWDsB0 root@berlin.mirror.pkgbuild.com (RSA)
+256 SHA256:0JchbCV9tVxZeUSSimroepNRsMDx6OrMiQT1HjDRy58 root@taipei.mirror.pkgbuild.com (ECDSA)
+256 SHA256:PzWtmC+MdJ2GEDvSqSiPD6+H7NFNboFKS0Sl1j/Y5yY root@taipei.mirror.pkgbuild.com (ED25519)
+512 SHA256:tgwgn69CmaUW2+F5o+/Wa3zo29XFyWqCpu+vSDUkUUA root@taipei.mirror.pkgbuild.com (MLDSA44-ED25519)
+3072 SHA256:+rc4ncJw/EbO6dl8PxaB/eatI8QxlOORfyyIRkYBcUo root@taipei.mirror.pkgbuild.com (RSA)
 
-256 MD5:9a:98:dc:ec:0e:bd:97:cc:ff:6c:f4:a2:6d:90:0a:22 root@berlin.mirror.pkgbuild.com (ECDSA)
-256 MD5:3d:57:53:1f:40:55:45:4c:fe:7f:2a:ff:c0:f1:e8:8c root@berlin.mirror.pkgbuild.com (ED25519)
-3072 MD5:b2:99:5a:20:14:89:33:99:a8:c2:43:e5:74:5f:a9:3d root@berlin.mirror.pkgbuild.com (RSA)
+256 MD5:ab:39:80:4e:a8:b1:f8:0a:04:9e:35:b6:3b:db:2c:f3 root@taipei.mirror.pkgbuild.com (ECDSA)
+256 MD5:40:bc:18:08:25:b9:7a:35:b4:04:39:07:d4:1c:dc:e1 root@taipei.mirror.pkgbuild.com (ED25519)
+512 MD5:87:04:4b:4a:8b:e5:e5:9b:80:c4:a5:05:30:dd:fe:a9 root@taipei.mirror.pkgbuild.com (MLDSA44-ED25519)
+3072 MD5:db:3e:5f:1b:be:0d:69:92:3e:38:29:4d:4d:65:d0:15 root@taipei.mirror.pkgbuild.com (RSA)
 
 # test.pkgbuild.com
 256 SHA256:TCZ/Sc9wwT07JeRac+6SKX+4kaMEY7im3ks+yN8psS8 root@packer-base-image (ECDSA)
