@@ -7,6 +7,9 @@ RUST_LOG=info,buildbtw=debug,sqlx::query=warn,hyper_util::client=info,sea_orm_mi
 RUST_LOG=info,sqlx::query=warn,hyper_util::client=info,sea_orm_migration=warn,sea_orm=info,h2=info
 {% endif %}
 
+{# Only production deployment stage shall not taint build artifacts #}
+BUILDBTW_TAINT_BUILD_ARTIFACTS={{ 'false' if buildbtw_stage == 'production' else 'true' }}
+
 BUILDBTW_DATABASE_FILE=/var/lib/buildbtw/buildbtw.sqlite
 BUILDBTW_DATA_DIR=/var/lib/buildbtw/data
 BUILDBTW_COOKIE_ENCRYPTION_KEY={{ vault_buildbtw_cookie_encryption_key }}
