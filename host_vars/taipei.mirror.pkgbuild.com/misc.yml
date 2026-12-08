@@ -8,4 +8,4 @@ ipv6_ignore_ra: true
 network_interface: enp3s0
 
 wireguard_address: 10.0.0.52
-wireguard_public_key: 9R3ZurGRt5/DT+ElMXrV89XMEdmJnfKv67shDKY4cXc=
+wireguard_public_key: GhJmBpKPN5GnbvHzL6ouocGth2nqNDsbVpPwLJEmzi0=
