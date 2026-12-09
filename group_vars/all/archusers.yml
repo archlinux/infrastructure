@@ -779,6 +779,13 @@ arch_users:
       - packager
       - junior-packager
       - tu
+  schard:
+    name: "schard"
+    ssh_key: schard.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
   segaja:
     name: "Andreas Schleifer"
     email: "segaja@archlinux.org"
