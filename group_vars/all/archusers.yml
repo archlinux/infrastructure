@@ -728,6 +728,13 @@ arch_users:
       - packager
       - junior-packager
       - tu
+  schard:
+    name: "schard"
+    ssh_key: schard.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
   seblu:
     name: "Sébastien Luttringer"
     email: "seblu@archlinux.org"
