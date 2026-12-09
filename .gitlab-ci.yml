@@ -15,16 +15,35 @@ ansible-lint:
     - ansible-lint $(printf -- "--exclude %s " */*/vault_*)
 
 archusers-lint:
-  before_script:
-    - pacman -Syu go-yq diffutils
-  script:
-    # Enforce key ordering in archuser.yml
-    - keys=$(yq '.arch_users | keys | .[]' "group_vars/all/archusers.yml")
-    - diff=$(diff -u <(printf '%s\n' "$keys") <(printf '%s\n' "$keys" | LC_ALL=C sort))
-    - test -n "$diff" && echo "$diff" && exit 1
+  run:
+    - name: "dependencies"
+      script: pacman -Syu --needed --noconfirm diffutils findutils go-yq
+    - name: "enforce_key_ordering"
+      script: |
+        keys=$(yq '.arch_users | keys | .[]' "group_vars/all/archusers.yml")
+        diff=$(diff -u <(printf '%s\n' "$keys") <(printf '%s\n' "$keys" | LC_ALL=C sort))
+        if [[ -n "$diff" ]]; then
+          echo "archusers.yml not sorted:"
+          echo "$diff"
+          exit 1
+        fi
+    - name: "enforce_ssh_key_commited"
+      script: |
+        missing=()
+        for keyfile in $(yq ".arch_users[] | select( .ssh_key != null ) .ssh_key" group_vars/all/archusers.yml); do
+          if [[ ! -f "pubkeys/${keyfile}" ]]; then
+            missing+=("pubkeys/${keyfile}")
+          fi
+        done
+        if (( ${#missing[@]} != 0 )); then
+          echo "Missing SSH Key:"
+          echo "${missing[@]}"
+          exit 1
+        fi
   only:
     changes:
       - group_vars/all/archusers.yml
+      - pubkeys/*
 
 terraform-validate:
   before_script:
