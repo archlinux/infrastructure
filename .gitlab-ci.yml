@@ -14,6 +14,18 @@ ansible-lint:
     # Fix load-failure: Failed to load or parse file
     - ansible-lint $(printf -- "--exclude %s " */*/vault_*)
 
+archusers-lint:
+  before_script:
+    - pacman -Syu go-yq diffutils
+  script:
+    # Enforce key ordering in archuser.yml
+    - keys=$(yq '.arch_users | keys | .[]' "group_vars/all/archusers.yml")
+    - diff=$(diff -u <(printf '%s\n' "$keys") <(printf '%s\n' "$keys" | LC_ALL=C sort))
+    - test -n "$diff" && echo "$diff" && exit 1
+  only:
+    changes:
+      - group_vars/all/archusers.yml
+
 terraform-validate:
   before_script:
     - pacman -Syu --needed --noconfirm terraform diffutils
