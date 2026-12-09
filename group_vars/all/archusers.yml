@@ -8,9 +8,6 @@ arch_groups:
   - junior-packager
 
 arch_users:
-  alertmanager:
-    name: ""
-    groups: []
   accounts:
     name: ""
     groups: []
@@ -39,6 +36,9 @@ arch_users:
       - tu
       - packager
       - junior-packager
+  alertmanager:
+    name: ""
+    groups: []
   alex19ep:
     name: "Alexander Epaneshnikov"
     email: "alex19ep@archlinux.org"
@@ -51,16 +51,6 @@ arch_users:
     name: "Maxime Gauduin"
     email: "alucryd@archlinux.org"
     ssh_key: alucryd.pub
-    groups:
-      - dev
-      - junior-dev
-      - tu
-      - packager
-      - junior-packager
-  artafinde:
-    name: "Leonidas Spyropoulos"
-    email: "artafinde@archlinux.org"
-    ssh_key: "artafinde.pub"
     groups:
       - dev
       - junior-dev
@@ -94,6 +84,16 @@ arch_users:
       - tu
       - packager
       - junior-packager
+  andyrtr:
+    name: "Andreas Radke"
+    email: "andyrtr@archlinux.org"
+    ssh_key: andyrtr.pub
+    groups:
+      - dev
+      - junior-dev
+      - tu
+      - packager
+      - junior-packager
   anonfunc:
     name: "Giovanni Harting"
     email: "anonfunc@archlinux.org"
@@ -106,16 +106,6 @@ arch_users:
     email: "anthraxx@archlinux.org"
     ssh_key: anthraxx.pub
     shell: /bin/zsh
-    groups:
-      - dev
-      - junior-dev
-      - tu
-      - packager
-      - junior-packager
-  andyrtr:
-    name: "Andreas Radke"
-    email: "andyrtr@archlinux.org"
-    ssh_key: andyrtr.pub
     groups:
       - dev
       - junior-dev
@@ -157,6 +147,16 @@ arch_users:
       - dev
       - junior-dev
       - tu
+  artafinde:
+    name: "Leonidas Spyropoulos"
+    email: "artafinde@archlinux.org"
+    ssh_key: "artafinde.pub"
+    groups:
+      - dev
+      - junior-dev
+      - tu
+      - packager
+      - junior-packager
   auerhuhn:
     name: "Claudia Pellegrino"
     email: "auerhuhn@archlinux.org"
@@ -360,6 +360,16 @@ arch_users:
       - packager
       - junior-packager
       - tu
+  freswa:
+    name: "Frederik Schwan"
+    email: "freswa@archlinux.org"
+    ssh_key: freswa.pub
+    groups:
+      - packager
+      - junior-packager
+      - dev
+      - junior-dev
+      - tu
   gitlab:
     name: ""
     groups: []
@@ -511,6 +521,14 @@ arch_users:
       - mail.archlinux.org
     groups:
       - support-staff
+  kpcyrd:
+    name: "Kpcyrd"
+    email: "kpcyrd@archlinux.org"
+    ssh_key: kpcyrd.pub
+    groups:
+      - packager
+      - junior-packager
+      - tu
   kycko:
     name: "Anton Samartsev"
     email: "kycko@archlinux.org"
@@ -571,6 +589,19 @@ arch_users:
     groups:
       - packager
       - junior-packager
+  # packager login disabled due to marginally trusted key
+  # https://gitlab.archlinux.org/archlinux/archlinux-keyring/-/issues/269#note_398866
+  morganamilo:
+    name: "Morgan Adamiec"
+    email: "morganamilo@archlinux.org"
+    ssh_key: morganamilo.pub
+    groups:
+      - support-staff
+      # - packager
+      # - junior-packager
+      # - tu
+    hosts:
+      - mail.archlinux.org
   moson:
     name: "Mario Oenning"
     email: "moson@archlinux.org"
@@ -618,13 +649,6 @@ arch_users:
       - packager
       - junior-packager
       - tu
-  ptr1337:
-    name: "Peter Jung"
-    email: "ptr1337@archlinux.org"
-    ssh_key: ptr1337.pub
-    groups:
-      - packager
-      - junior-packager
   pierre:
     name: "Pierre Schmitz"
     email: "pierre@archlinux.org"
@@ -650,6 +674,13 @@ arch_users:
       - packager
       - junior-packager
       - tu
+  ptr1337:
+    name: "Peter Jung"
+    email: "ptr1337@archlinux.org"
+    ssh_key: ptr1337.pub
+    groups:
+      - packager
+      - junior-packager
   rafaelff:
     name: "Rafael Fontenelle"
     email: rafaelff@archlinux.org
@@ -658,6 +689,30 @@ arch_users:
       - support-staff
     hosts:
       - mail.archlinux.org
+  raffomania:
+    name: "Rafael Epplée"
+    email: "raffomania@archlinux.org"
+    ssh_key: raffomania.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
+  raster:
+    name: "Carsten Haitzler"
+    email: "raster@archlinux.org"
+    ssh_key: raster.pub
+    groups:
+      - packager
+      - junior-packager
+      - tu
+  rgacogne:
+    name: "Remi Rgacogne"
+    email: "rgacogne@archlinux.org"
+    ssh_key: rgacogne.pub
+    groups:
+      - packager
+      - junior-packager
+      - tu
   sangy:
     name: "Santiago Torres-Arias"
     email: "santiago@archlinux.org"
@@ -665,29 +720,6 @@ arch_users:
     groups:
       - packager
       - junior-packager
-      - tu
-  # packager login disabled due to marginally trusted key
-  # https://gitlab.archlinux.org/archlinux/archlinux-keyring/-/issues/269#note_398866
-  morganamilo:
-    name: "Morgan Adamiec"
-    email: "morganamilo@archlinux.org"
-    ssh_key: morganamilo.pub
-    groups:
-      - support-staff
-      # - packager
-      # - junior-packager
-      # - tu
-    hosts:
-      - mail.archlinux.org
-  freswa:
-    name: "Frederik Schwan"
-    email: "freswa@archlinux.org"
-    ssh_key: freswa.pub
-    groups:
-      - packager
-      - junior-packager
-      - dev
-      - junior-dev
       - tu
   seblu:
     name: "Sébastien Luttringer"
@@ -699,6 +731,14 @@ arch_users:
       - junior-packager
       - dev
       - junior-dev
+      - tu
+  segaja:
+    name: "Andreas Schleifer"
+    email: "segaja@archlinux.org"
+    ssh_key: segaja.pub
+    groups:
+      - packager
+      - junior-packager
       - tu
   serebit:
     name: "Campbell Jones"
@@ -724,50 +764,10 @@ arch_users:
       - mail.archlinux.org
     groups:
       - support-staff
-  kpcyrd:
-    name: "Kpcyrd"
-    email: "kpcyrd@archlinux.org"
-    ssh_key: kpcyrd.pub
-    groups:
-      - packager
-      - junior-packager
-      - tu
-  raster:
-    name: "Carsten Haitzler"
-    email: "raster@archlinux.org"
-    ssh_key: raster.pub
-    groups:
-      - packager
-      - junior-packager
-      - tu
-  raffomania:
-    name: "Rafael Epplée"
-    email: "raffomania@archlinux.org"
-    ssh_key: raffomania.pub
-    hosts:
-      - mail.archlinux.org
-    groups:
-      - support-staff
-  rgacogne:
-    name: "Remi Rgacogne"
-    email: "rgacogne@archlinux.org"
-    ssh_key: rgacogne.pub
-    groups:
-      - packager
-      - junior-packager
-      - tu
   spupykin:
     name: "Sergej Pupykin"
     email: "spupykin@archlinux.org"
     ssh_key: spupykin.pub
-    groups:
-      - packager
-      - junior-packager
-      - tu
-  segaja:
-    name: "Andreas Schleifer"
-    email: "segaja@archlinux.org"
-    ssh_key: segaja.pub
     groups:
       - packager
       - junior-packager
