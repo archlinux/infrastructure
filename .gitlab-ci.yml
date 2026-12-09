@@ -26,3 +26,7 @@ terraform-validate:
     - terraform init -backend=false
     - terraform validate
     - terraform fmt --check --diff
+  only:
+    changes:
+      - tf-stage1/*
+      - tf-stage2/*
