@@ -47,14 +47,6 @@ arch_users:
       - tu
       - packager
       - junior-packager
-  allan:
-    name: "Allan McRae"
-    email: "allan@archlinux.org"
-    ssh_key: allan.pub
-    hosts:
-      - mail.archlinux.org
-    groups:
-      - support-staff
   alucryd:
     name: "Maxime Gauduin"
     email: "alucryd@archlinux.org"
