@@ -18,10 +18,14 @@ if [[ $FROM_VERSION == $TO_VERSION ]]; then
 	exit 1
 fi
 
-# free space check
-used_space=$(df --local --output=pcent /var/lib/postgres/ | grep -Po '[0-9]{1,3}(?=%)')
-if (( $used_space >= 50 )); then
-	echo "ERROR: not enough free space for upgrade with backup, aborting..."
+# free space check: pg_upgrade copies the data files into the new cluster
+# while the old one is kept as a backup, so we need at least 1x the database
+# size; require 2.5x to leave headroom for WAL and regular operation afterwards
+database_size=$(du --summarize --block-size=1 /var/lib/postgres/data | cut --fields=1)
+available_space=$(df --local --output=avail --block-size=1 /var/lib/postgres/data | tail --lines=1)
+required_space=$((database_size * 5 / 2))
+if (( available_space < required_space )); then
+	echo "ERROR: not enough free space for upgrade with backup; need $required_space bytes, have $available_space bytes, aborting..."
 	exit 2
 fi
 
