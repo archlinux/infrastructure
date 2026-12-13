@@ -73,7 +73,7 @@ server {
     access_log   /var/log/nginx/{{ gitlab_domain }}/access.log.json json_main;
     error_log    /var/log/nginx/{{ gitlab_domain }}/error.log;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 
@@ -133,7 +133,7 @@ server {
     access_log   /var/log/nginx/{{ gitlab_pages_domain }}/access.log.json json_main;
     error_log    /var/log/nginx/{{ gitlab_pages_domain }}/error.log;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 

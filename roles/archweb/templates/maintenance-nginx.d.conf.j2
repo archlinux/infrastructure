@@ -28,7 +28,7 @@ server {
     access_log   {{ maintenance_logs_dir }}/{{ service_domain }}-access.log.json json_reduced;
     error_log    {{ maintenance_logs_dir }}/{{ service_domain }}-error.log;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 
@@ -101,7 +101,7 @@ server {
     access_log   {{ maintenance_logs_dir }}/{{ service_domain }}-access.log.json json_reduced;
     error_log    {{ maintenance_logs_dir }}/{{ service_domain }}-error.log;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 

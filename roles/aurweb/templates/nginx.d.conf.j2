@@ -42,7 +42,7 @@ server {
     access_log off;
     error_log /dev/null;
 
-    acme_certificate     letsencrypt;
+    acme_certificate     letsencrypt key=ecdsa:384;
     ssl_certificate      $acme_certificate;
     ssl_certificate_key  $acme_certificate_key;
 
