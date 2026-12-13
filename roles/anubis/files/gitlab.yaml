@@ -2,6 +2,8 @@
   action: ALLOW
   expression:
     any:
+      # SAML login
+      - path == "/users/auth/saml" || path == "/users/auth/saml/callback"
       # Allow subresource requests
       - '"Cookie" in headers && headers["Cookie"].matches("(^| )_gitlab_session=") && "Sec-Fetch-Mode" in headers && headers["Sec-Fetch-Mode"].matches("^(cors|no-cors|same-origin|websocket)$")'
       # Allow common paths
