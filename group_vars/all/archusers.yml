@@ -566,6 +566,13 @@ arch_users:
       - dev
       - junior-dev
       - tu
+  lone_wolf:
+    name: "lone_wolf"
+    ssh_key: lone_wolf.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
   mark:
     name: "Mark Hegreberg"
     email: "mark@archlinux.org"
@@ -721,6 +728,13 @@ arch_users:
       - packager
       - junior-packager
       - tu
+  schard:
+    name: "schard"
+    ssh_key: schard.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
   seblu:
     name: "Sébastien Luttringer"
     email: "seblu@archlinux.org"
@@ -839,6 +853,13 @@ arch_users:
       - dev
       - junior-dev
       - tu
+  v1del:
+    name: "v1del"
+    ssh_key: v1del.pub
+    hosts:
+      - mail.archlinux.org
+    groups:
+      - support-staff
   wahrwolf:
     name: "Vincent Dahmen"
     ssh_key: wahrwolf.pub
