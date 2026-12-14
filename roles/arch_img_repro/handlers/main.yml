@@ -1,0 +1,6 @@
+- name: Apply sysctl settings # noqa no-changed-when
+  command: sysctl --system
+
+- name: Daemon reload
+  systemd_service:
+    daemon-reload: true
