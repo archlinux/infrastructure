@@ -14,6 +14,37 @@ ansible-lint:
     # Fix load-failure: Failed to load or parse file
     - ansible-lint $(printf -- "--exclude %s " */*/vault_*)
 
+archusers-lint:
+  run:
+    - name: "dependencies"
+      script: pacman -Syu --needed --noconfirm diffutils findutils go-yq
+    - name: "enforce_key_ordering"
+      script: |
+        keys=$(yq '.arch_users | keys | .[]' "group_vars/all/archusers.yml")
+        diff=$(diff -u <(printf '%s\n' "$keys") <(printf '%s\n' "$keys" | LC_ALL=C sort))
+        if [[ -n "$diff" ]]; then
+          echo "archusers.yml not sorted:"
+          echo "$diff"
+          exit 1
+        fi
+    - name: "enforce_ssh_key_commited"
+      script: |
+        missing=()
+        for keyfile in $(yq ".arch_users[] | select( .ssh_key != null ) .ssh_key" group_vars/all/archusers.yml); do
+          if [[ ! -f "pubkeys/${keyfile}" ]]; then
+            missing+=("pubkeys/${keyfile}")
+          fi
+        done
+        if (( ${#missing[@]} != 0 )); then
+          echo "Missing SSH Key:"
+          echo "${missing[@]}"
+          exit 1
+        fi
+  only:
+    changes:
+      - group_vars/all/archusers.yml
+      - pubkeys/*
+
 terraform-validate:
   before_script:
     - pacman -Syu --needed --noconfirm terraform diffutils
@@ -26,3 +57,7 @@ terraform-validate:
     - terraform init -backend=false
     - terraform validate
     - terraform fmt --check --diff
+  only:
+    changes:
+      - tf-stage1/*
+      - tf-stage2/*
