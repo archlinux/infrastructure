@@ -469,6 +469,21 @@ groups:
           summary: Workhorse has high error rates
           description: Workhorse route {{ $labels.route }} method {{ $labels.method }} has more than 10% errors ({{ $value | printf "%.1f" }}%) for the last 60 minutes.
 
+  - name: gitlab_runner
+    interval: 1m
+    rules:
+      # Jobs failing because of the runner itself, not because of the job's script/content
+      - alert: GitlabRunnerErrors
+        expr: |
+          sum by (instance, failure_reason) (
+            increase(gitlab_runner_failed_jobs_total{failure_reason=~"runner_system_failure|image_pull_failure"}[1h])
+          ) >= 3
+        labels:
+          severity: warning
+        annotations:
+          summary: "GitLab runner {{ $labels.instance }} is failing jobs ({{ $labels.failure_reason }})"
+          description: '{{ $value | printf "%.0f" }} jobs on {{ $labels.instance }} failed with reason {{ $labels.failure_reason }} in the last hour.'
+
   - name: blackbox
     interval: 15s
     rules:
