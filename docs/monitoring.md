@@ -76,3 +76,33 @@ Some fun statistics are scraped from aur.archlinux.org using `curl` and `hq` as 
 ### Smart
 
 TODO:
+
+## Deleting log entries from loki
+
+```bash
+curl --globoff --request POST \
+    "http://127.0.0.1:3100/loki/api/v1/delete?query={instance=\"aur.archlinux.org\",job=\"nginx\"}&start=$(date -d "30 days ago" +"%s")&end=$(date -d "3 days ago" +"%s")" \
+    --header 'X-Scope-OrgID: 1'
+```
+
+Alternatively you can use `trurl` to more easily compose the URL:
+
+```bash
+URL=$(trurl --url http://127.0.0.1:3100/loki/api/v1/delete \
+    --append query='query={instance="aur.archlinux.org",job="nginx"}' \
+    --append query="start=$(date -d "30 days ago" +"%s")" \
+    --append query="end=$(date -d "3 days ago" +"%s")")
+
+curl --reqeuest POST --header 'X-Scope-OrgID: 1' "${URL}"
+```
+
+Afterwards you can view the status of the deletion request which will be
+processed after 24 hours:
+
+```bash
+curl --header 'X-Scope-OrgID: 1' \
+     --request GET 'http://127.0.0.1:3100/loki/api/v1/delete' \
+   | jq
+```
+
+See https://grafana.com/docs/loki/latest/operations/storage/logs-deletion/ for more information.
