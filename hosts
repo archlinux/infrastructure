@@ -36,6 +36,7 @@ mirror.pkgbuild.com
 [geo_mirror_name_servers]
 london.mirror.pkgbuild.com
 umea.mirror.pkgbuild.com
+warsaw.mirror.pkgbuild.com
 
 [geo_mirrors]
 berlin.mirror.pkgbuild.com
