@@ -7,7 +7,7 @@ domains:
     records:
       {{ domain }}:
         - soa: {{ groups['geo_mirrors'] | first }}. root.archlinux.org. 2022042701 3600 1800 604800 3600
-        {% for host in groups['geo_mirrors'] %}
+        {% for host in groups['geo_mirror_name_servers'] %}
         - ns:
             ttl: {{ geo_options[domain]['ns_ttl'] | default(86400) }}
             content: {{ host }}

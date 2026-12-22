@@ -268,7 +268,8 @@ resource "hcloud_zone_rrset" "geo_ns" {
   ttl  = lookup(local.geo_domains[each.key], "ttl", 86400)
   records = [
     { value = "london.mirror.pkgbuild.com." },
-    { value = "umea.mirror.pkgbuild.com." }
+    { value = "umea.mirror.pkgbuild.com." },
+    { value = "warsaw.mirror.pkgbuild.com." }
   ]
 }
 
