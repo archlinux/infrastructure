@@ -59,6 +59,7 @@
   loop:
     - anthraxx@archlinux.org
     - jelle@archlinux.org
+    - antiz@archlinux.org
   register: gpg
   changed_when: "gpg.rc == 0"
 
