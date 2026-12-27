@@ -186,6 +186,14 @@ resource "keycloak_realm_user_profile" "archlinux" {
     validator {
       name = "up-username-not-idn-homograph"
     }
+
+    validator {
+      name = "pattern"
+      config = {
+        pattern       = "^[^@]+$"
+        error-message = "Invalid username"
+      }
+    }
   }
 
   attribute {
