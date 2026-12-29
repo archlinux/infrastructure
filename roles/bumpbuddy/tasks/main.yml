@@ -1,5 +1,5 @@
 - name: Install dependencies
-  pacman: name=arch-pkg-repo-updater,devtools,jq,nvchecker,git,pyalpm,python-awesomeversion,python-jq,python-lxml,python-packaging state=present
+  pacman: name=python,python-alpm,python-gitlab,python-requests,arch-pkg-repo-updater,devtools,nvchecker,git,pyalpm,python-awesomeversion,python-jq,python-lxml,python-packaging state=present
 
 - name: Clone bumpbuddy repo # noqa: latest
   git: repo=https://gitlab.archlinux.org/archlinux/bumpbuddy.git dest=/opt/bumpbuddy version="{{ bumpbuddy_version }}" force=true
@@ -18,7 +18,7 @@
   file: path=/home/bumpbuddy/.config/nvchecker state=directory mode=0755 owner=bumpbuddy group=bumpbuddy
 
 - name: Create symlink for main script
-  file: src=/opt/bumpbuddy/checker.sh dest=/usr/local/bin/bumpbuddy.sh owner=root group=root state=link
+  file: src=/opt/bumpbuddy/checker.py dest=/usr/local/bin/bumpbuddy owner=root group=root state=link
 
 - name: Install systemd services and timers
   copy: src="{{ item }}" dest="/etc/systemd/system/{{ item }}" owner=root group=root mode=0644

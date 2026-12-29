@@ -7,4 +7,4 @@ After=network-online.target
 Type=oneshot
 User=bumpbuddy
 EnvironmentFile=/etc/conf.d/bumpbuddy
-ExecStart=/usr/local/bin/bumpbuddy.sh
+ExecStart=/usr/local/bin/bumpbuddy
